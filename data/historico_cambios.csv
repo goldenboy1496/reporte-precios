@@ -987,3 +987,9 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1795880006_HN_diunsa_Galaxy-A36 5G_8+256,2026-11-28 09:33:26,HN,L,Diunsa,diunsa,Galaxy-A36 5G,8+256,Smartphones,9490.0,8990.0,-500.0,-5.27,baja
 1795880006_HN_walmart_hn_Galaxy S26 Ultra_256GB,2026-11-28 09:33:26,HN,L,Walmart,walmart_hn,Galaxy S26 Ultra,256GB,Smartphones,40954.0,28995.0,-11959.0,-29.2,baja
 1795896792_GT_elektra_Galaxy S25 FE_8+256,2026-11-28 14:13:12,GT,Q,Elektra,elektra,Galaxy S25 FE,8+256,Smartphones,4999.0,4799.0,-200.0,-4.0,baja
+1795988911_GT_elektra_Galaxy-A17_4+128,2026-11-29 15:48:31,GT,Q,Elektra,elektra,Galaxy-A17,4+128,Smartphones,1895.0,1799.0,-96.0,-5.07,baja
+1795988911_GT_elektra_Galaxy S25 FE_8+256,2026-11-29 15:48:31,GT,Q,Elektra,elektra,Galaxy S25 FE,8+256,Smartphones,4799.0,4999.0,200.0,4.17,subida
+1795988911_GT_elektra_Galaxy S26 FE_8+256,2026-11-29 15:48:31,GT,Q,Elektra,elektra,Galaxy S26 FE,8+256,Smartphones,7799.0,6599.0,-1200.0,-15.39,baja
+1795988912_SV_curacao_sv_Galaxy S26 Ultra_256GB,2026-11-29 15:48:32,SV,$,La Curacao,curacao_sv,Galaxy S26 Ultra,256GB,Smartphones,1599.0,1305.0,-294.0,-18.39,baja
+1795988912_HN_diunsa_Galaxy S26 FE_8+128,2026-11-29 15:48:32,HN,L,Diunsa,diunsa,Galaxy S26 FE,8+128,Smartphones,24190.0,24990.0,800.0,3.31,subida
+1795988912_HN_diunsa_Galaxy S25 Ultra_12+256,2026-11-29 15:48:32,HN,L,Diunsa,diunsa,Galaxy S25 Ultra,12+256,Smartphones,28990.0,25990.0,-3000.0,-10.35,baja
