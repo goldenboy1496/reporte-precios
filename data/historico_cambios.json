@@ -16158,5 +16158,21 @@
     "diferencia": -3500.0,
     "pct_cambio": -50.0,
     "tipo": "baja"
+  },
+  {
+    "id": "1796070702_HN_walmart_hn_Galaxy S25 Ultra_12+256",
+    "fecha": "2026-11-30 14:31:42",
+    "pais": "HN",
+    "moneda": "L",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_hn",
+    "mobile": "Galaxy S25 Ultra",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 21995.0,
+    "precio_nuevo": 28795.0,
+    "diferencia": 6800.0,
+    "pct_cambio": 30.92,
+    "tipo": "subida"
   }
 ]
