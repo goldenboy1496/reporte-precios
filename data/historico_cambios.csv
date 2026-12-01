@@ -1122,3 +1122,24 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796148501_SV_siman_Galaxy Buds4 Pro_,2026-12-01 12:08:21,SV,$,Siman,siman,Galaxy Buds4 Pro,,Wearables,219.0,249.0,30.0,13.7,subida
 1796148501_SV_siman_Watch8 Classic 46mm BT_,2026-12-01 12:08:21,SV,$,Siman,siman,Watch8 Classic 46mm BT,,Wearables,479.0,529.0,50.0,10.44,subida
 1796148501_SV_siman_Watch8 44mm BT_,2026-12-01 12:08:21,SV,$,Siman,siman,Watch8 44mm BT,,Wearables,289.0,409.0,120.0,41.52,subida
+1796162942_GT_elektra_Galaxy-A07s_4+128,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A07s,4+128,Smartphones,1795.0,1799.0,4.0,0.22,subida
+1796162942_GT_elektra_Galaxy-A17_4+128,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A17,4+128,Smartphones,1799.0,1959.0,160.0,8.89,subida
+1796162942_GT_elektra_Galaxy-A18_4+128,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A18,4+128,Smartphones,2345.0,2349.0,4.0,0.17,subida
+1796162942_GT_elektra_Galaxy-A17_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A17,8+256,Smartphones,2495.0,3099.0,604.0,24.21,subida
+1796162942_GT_elektra_Galaxy-A27 5G_6+128,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A27 5G,6+128,Smartphones,2895.0,2999.0,104.0,3.59,subida
+1796162942_GT_elektra_Galaxy-A37 5G_6+128,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A37 5G,6+128,Smartphones,3295.0,3379.0,84.0,2.55,subida
+1796162942_GT_elektra_Galaxy-A27 5G_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A27 5G,8+256,Smartphones,3695.0,3749.0,54.0,1.46,subida
+1796162942_GT_elektra_Galaxy-A37 5G_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A37 5G,8+256,Smartphones,3695.0,3999.0,304.0,8.23,subida
+1796162942_GT_elektra_Galaxy-A56 5G_256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A56 5G,256,Smartphones,4145.0,4149.0,4.0,0.1,subida
+1796162942_GT_elektra_Galaxy-A57 5G_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy-A57 5G,8+256,Smartphones,3995.0,4699.0,704.0,17.62,subida
+1796162942_GT_elektra_Galaxy S25 FE_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S25 FE,8+256,Smartphones,4999.0,5799.0,800.0,16.0,subida
+1796162942_GT_elektra_Galaxy S26 FE_8+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S26 FE,8+256,Smartphones,7799.0,7819.0,20.0,0.26,subida
+1796162942_GT_elektra_Galaxy S25 Ultra_12+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S25 Ultra,12+256,Smartphones,5595.0,7519.0,1924.0,34.39,subida
+1796162942_GT_elektra_Galaxy Z Flip7_12+512GB,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy Z Flip7,12+512GB,Smartphones,9999.0,9699.0,-300.0,-3.0,baja
+1796162942_GT_elektra_Galaxy S26+_12+256,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S26+,12+256,Smartphones,9999.0,9799.0,-200.0,-2.0,baja
+1796162942_GT_elektra_Galaxy S26 Ultra_256GB,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S26 Ultra,256GB,Smartphones,8895.0,9999.0,1104.0,12.41,subida
+1796162942_GT_elektra_Galaxy S26 Ultra_12+512GB,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy S26 Ultra,12+512GB,Smartphones,11995.0,13399.0,1404.0,11.7,subida
+1796162942_GT_elektra_Buds Core_,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Buds Core,,Wearables,379.0,399.0,20.0,5.28,subida
+1796162942_GT_elektra_Galaxy Watch Ultra_,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy Watch Ultra,,Wearables,2949.0,3399.0,450.0,15.26,subida
+1796162942_GT_elektra_Galaxy Watch Ultra Refresh_,2026-12-01 16:09:02,GT,Q,Elektra,elektra,Galaxy Watch Ultra Refresh,,Wearables,2949.0,3399.0,450.0,15.26,subida
+1796162942_HN_walmart_hn_Galaxy S26 Ultra_12+512GB,2026-12-01 16:09:02,HN,L,Walmart,walmart_hn,Galaxy S26 Ultra,12+512GB,Smartphones,30995.0,30065.15,-929.85,-3.0,baja
