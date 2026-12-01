@@ -1027,3 +1027,60 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796087458_HN_walmart_hn_Galaxy-A57 5G_8+256,2026-11-30 19:10:58,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,8+256,Smartphones,11795.0,11559.1,-235.9,-2.0,baja
 1796087458_HN_walmart_hn_Galaxy-A57 5G_12+512,2026-11-30 19:10:58,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,12+512,Smartphones,14995.0,14695.1,-299.9,-2.0,baja
 1796087458_HN_walmart_hn_Galaxy S26+_12+256,2026-11-30 19:10:58,HN,L,Walmart,walmart_hn,Galaxy S26+,12+256,Smartphones,39995.0,38795.15,-1199.85,-3.0,baja
+1796130636_GT_gallo_Galaxy-A07_4+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A07,4+128,Smartphones,1298.0,1748.0,450.0,34.67,subida
+1796130636_GT_gallo_Galaxy-A07s_4+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A07s,4+128,Smartphones,1448.0,1799.0,351.0,24.24,subida
+1796130636_GT_gallo_Galaxy-A17_4+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A17,4+128,Smartphones,1898.0,1959.0,61.0,3.21,subida
+1796130636_GT_gallo_Galaxy-A17_8+256,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A17,8+256,Smartphones,2698.0,3098.0,400.0,14.83,subida
+1796130636_GT_gallo_Galaxy-A27 5G_6+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A27 5G,6+128,Smartphones,2899.0,2998.0,99.0,3.41,subida
+1796130636_GT_walmart_Galaxy-A27 5G_6+128,2026-12-01 07:10:36,GT,Q,Walmart,walmart,Galaxy-A27 5G,6+128,Smartphones,2939.02,2449.02,-490.0,-16.67,baja
+1796130636_GT_gallo_Galaxy-A36 5G_8+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A36 5G,8+128,Smartphones,2799.0,2998.0,199.0,7.11,subida
+1796130636_GT_gallo_Galaxy-A36 5G_8+256,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A36 5G,8+256,Smartphones,3199.0,3248.0,49.0,1.53,subida
+1796130636_GT_gallo_Galaxy-A37 5G_6+128,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A37 5G,6+128,Smartphones,3298.0,3349.0,51.0,1.55,subida
+1796130636_GT_gallo_Galaxy-A57 5G_8+256,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy-A57 5G,8+256,Smartphones,4548.0,4698.0,150.0,3.3,subida
+1796130636_GT_gallo_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy S25 Ultra,12+256,Smartphones,8399.0,8898.0,499.0,5.94,subida
+1796130636_GT_walmart_Galaxy S26+_12+256,2026-12-01 07:10:36,GT,Q,Walmart,walmart,Galaxy S26+,12+256,Smartphones,11363.1,6859.02,-4504.08,-39.64,baja
+1796130636_GT_gallo_Galaxy S26 Ultra_256GB,2026-12-01 07:10:36,GT,Q,El Gallo más Gallo,gallo,Galaxy S26 Ultra,256GB,Smartphones,9499.0,9998.0,499.0,5.25,subida
+1796130636_GT_walmart_Galaxy S26 Ultra_256GB,2026-12-01 07:10:36,GT,Q,Walmart,walmart,Galaxy S26 Ultra,256GB,Smartphones,10775.1,9207.1,-1568.0,-14.55,baja
+1796130636_GT_max_Watch7 40mm_,2026-12-01 07:10:36,GT,Q,MAX,max,Watch7 40mm,,Wearables,996.0,1296.0,300.0,30.12,subida
+1796130636_SV_walmart_sv_Galaxy-A07s_4+128,2026-12-01 07:10:36,SV,$,Walmart,walmart_sv,Galaxy-A07s,4+128,Smartphones,279.0,220.0,-59.0,-21.15,baja
+1796130636_SV_curacao_sv_Galaxy-A17_4+128,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy-A17,4+128,Smartphones,219.0,255.0,36.0,16.44,subida
+1796130636_SV_siman_Galaxy-A08_4+128,2026-12-01 07:10:36,SV,$,Siman,siman,Galaxy-A08,4+128,Smartphones,255.0,245.0,-10.0,-3.92,baja
+1796130636_SV_curacao_sv_Galaxy-A17_8+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy-A17,8+256,Smartphones,309.0,399.0,90.0,29.13,subida
+1796130636_SV_prado_Galaxy-A27 5G_6+128,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy-A27 5G,6+128,Smartphones,309.0,374.0,65.0,21.04,subida
+1796130636_SV_curacao_sv_Galaxy-A27 5G_8+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy-A27 5G,8+256,Smartphones,429.0,495.0,66.0,15.38,subida
+1796130636_SV_curacao_sv_Galaxy-A37 5G_8+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy-A37 5G,8+256,Smartphones,449.0,469.0,20.0,4.45,subida
+1796130636_SV_prado_Galaxy-A37 5G_8+256,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy-A37 5G,8+256,Smartphones,459.01,534.0,74.99,16.34,subida
+1796130636_SV_curacao_sv_Galaxy-A57 5G_8+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy-A57 5G,8+256,Smartphones,565.0,589.0,24.0,4.25,subida
+1796130636_SV_curacao_sv_Galaxy S25 FE_8+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy S25 FE,8+256,Smartphones,549.0,739.0,190.0,34.61,subida
+1796130636_SV_prado_Galaxy S26 FE_8+256,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S26 FE,8+256,Smartphones,899.01,895.01,-4.0,-0.44,baja
+1796130636_SV_prado_Galaxy S26_12+256,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S26,12+256,Smartphones,969.0,1079.0,110.0,11.35,subida
+1796130636_SV_curacao_sv_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy S25 Ultra,12+256,Smartphones,1100.0,1149.0,49.0,4.45,subida
+1796130636_SV_prado_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S25 Ultra,12+256,Smartphones,999.0,1149.0,150.0,15.02,subida
+1796130636_SV_walmart_sv_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,SV,$,Walmart,walmart_sv,Galaxy S25 Ultra,12+256,Smartphones,885.0,876.15,-8.85,-1.0,baja
+1796130636_SV_curacao_sv_Galaxy S26+_12+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy S26+,12+256,Smartphones,1249.0,1299.0,50.0,4.0,subida
+1796130636_SV_prado_Galaxy S26+_12+256,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S26+,12+256,Smartphones,1189.0,1299.0,110.0,9.25,subida
+1796130636_SV_curacao_sv_Galaxy S26 Ultra_256GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy S26 Ultra,256GB,Smartphones,999.0,1329.0,330.0,33.03,subida
+1796130636_SV_curacao_sv_Galaxy S26 Ultra_12+512GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy S26 Ultra,12+512GB,Smartphones,1569.0,1629.0,60.0,3.82,subida
+1796130636_SV_curacao_sv_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,169.0,199.0,30.0,17.75,subida
+1796130636_SV_curacao_sv_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,209.0,234.0,25.0,11.96,subida
+1796130636_SV_prado_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,199.0,219.01,20.01,10.06,subida
+1796130636_SV_curacao_sv_Galaxy Tab A11+ Wifi (No Bookover)_6+128GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy Tab A11+ Wifi (No Bookover),6+128GB,Tablets,289.0,529.0,240.0,83.04,subida
+1796130636_SV_curacao_sv_Galaxy Tab A11+ 5G (No Bookcover)_6+128GB,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy Tab A11+ 5G (No Bookcover),6+128GB,Tablets,289.0,529.0,240.0,83.04,subida
+1796130636_SV_prado_Galaxy S10lite WIFI (No Book Cover)_6+128GB,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S10lite WIFI (No Book Cover),6+128GB,Tablets,339.0,379.0,40.0,11.8,subida
+1796130636_SV_prado_Galaxy S10lite WIFI (Book Cover Inbox)_6+128GB,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy S10lite WIFI (Book Cover Inbox),6+128GB,Tablets,339.0,379.0,40.0,11.8,subida
+1796130636_SV_prado_Galaxy Tab S10 FE Wifi (Book Cover  Inbox)_128GB,2026-12-01 07:10:36,SV,$,Prado,prado,Galaxy Tab S10 FE Wifi (Book Cover  Inbox),128GB,Tablets,499.0,559.0,60.0,12.02,subida
+1796130636_SV_curacao_sv_Galaxy Tab S12+ WIFI (No Keyboard Inbox)_12+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy Tab S12+ WIFI (No Keyboard Inbox),12+256,Tablets,1349.0,1689.0,340.0,25.2,subida
+1796130636_SV_curacao_sv_Galaxy Tab S12Ultra WIFI (No Keyboard Inbox)_12+256,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy Tab S12Ultra WIFI (No Keyboard Inbox),12+256,Tablets,1599.0,1969.0,370.0,23.14,subida
+1796130636_SV_curacao_sv_Galaxy BudsFE_,2026-12-01 07:10:36,SV,$,La Curacao,curacao_sv,Galaxy BudsFE,,Wearables,1029.0,1079.0,50.0,4.86,subida
+1796130636_SV_prado_Watch9 44mm BT_,2026-12-01 07:10:36,SV,$,Prado,prado,Watch9 44mm BT,,Wearables,374.0,384.0,10.0,2.67,subida
+1796130636_SV_prado_Watch9 40mm BT_,2026-12-01 07:10:36,SV,$,Prado,prado,Watch9 40mm BT,,Wearables,349.0,355.0,6.0,1.72,subida
+1796130636_HN_diunsa_Galaxy-A17_8+256,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy-A17,8+256,Smartphones,7990.0,10890.0,2900.0,36.3,subida
+1796130636_HN_walmart_hn_Galaxy-A17_8+256,2026-12-01 07:10:36,HN,L,Walmart,walmart_hn,Galaxy-A17,8+256,Smartphones,6678.7,9403.1,2724.4,40.79,subida
+1796130636_HN_walmart_hn_Galaxy-A57 5G_8+256,2026-12-01 07:10:36,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,8+256,Smartphones,11559.1,16655.1,5096.0,44.09,subida
+1796130636_HN_diunsa_Galaxy S26 FE_8+128,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy S26 FE,8+128,Smartphones,24190.0,24290.0,100.0,0.41,subida
+1796130636_HN_diunsa_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy S25 Ultra,12+256,Smartphones,28990.0,30590.0,1600.0,5.52,subida
+1796130636_HN_walmart_hn_Galaxy S25 Ultra_12+256,2026-12-01 07:10:36,HN,L,Walmart,walmart_hn,Galaxy S25 Ultra,12+256,Smartphones,28795.0,38295.0,9500.0,32.99,subida
+1796130636_HN_diunsa_Galaxy Buds 3FE_,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy Buds 3FE,,Wearables,2890.0,2990.0,100.0,3.46,subida
+1796130636_HN_diunsa_Galaxy Buds 3 [Jelly]_,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy Buds 3 [Jelly],,Wearables,2990.0,3390.0,400.0,13.38,subida
+1796130636_HN_diunsa_Galaxy Buds 4_,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy Buds 4,,Wearables,3990.0,4290.0,300.0,7.52,subida
+1796130636_HN_diunsa_Galaxy Buds4 Pro_,2026-12-01 07:10:36,HN,L,Diunsa,diunsa,Galaxy Buds4 Pro,,Wearables,5790.0,5890.0,100.0,1.73,subida
