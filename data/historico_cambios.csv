@@ -1101,3 +1101,24 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796134091_SV_siman_Galaxy Watch Ultra2_,2026-12-01 08:08:11,SV,$,Siman,siman,Galaxy Watch Ultra2,,Wearables,619.0,699.0,80.0,12.92,subida
 1796134091_SV_siman_Watch9 44mm BT_,2026-12-01 08:08:11,SV,$,Siman,siman,Watch9 44mm BT,,Wearables,369.0,409.0,40.0,10.84,subida
 1796134091_SV_siman_Watch9 40mm BT_,2026-12-01 08:08:11,SV,$,Siman,siman,Watch9 40mm BT,,Wearables,349.0,379.0,30.0,8.6,subida
+1796148501_GT_elektra_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,1299.0,1249.0,-50.0,-3.85,baja
+1796148501_GT_elektra_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,1696.0,1549.0,-147.0,-8.67,baja
+1796148501_GT_elektra_Galaxy Tab A11+ Wifi (No Bookover)_6+128GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Galaxy Tab A11+ Wifi (No Bookover),6+128GB,Tablets,2199.0,1849.0,-350.0,-15.92,baja
+1796148501_GT_elektra_Galaxy S10lite WIFI (No Book Cover)_6+128GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Galaxy S10lite WIFI (No Book Cover),6+128GB,Tablets,2699.0,2199.0,-500.0,-18.53,baja
+1796148501_GT_elektra_Galaxy S10lite WIFI (Book Cover Inbox)_6+128GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Galaxy S10lite WIFI (Book Cover Inbox),6+128GB,Tablets,2699.0,2199.0,-500.0,-18.53,baja
+1796148501_GT_elektra_Galaxy Tab S10 FE Wifi (Book Cover  Inbox)_128GB,2026-12-01 12:08:21,GT,Q,Elektra,elektra,Galaxy Tab S10 FE Wifi (Book Cover  Inbox),128GB,Tablets,3999.0,3699.0,-300.0,-7.5,baja
+1796148501_SV_prado_Galaxy-A27 5G_6+128,2026-12-01 12:08:21,SV,$,Prado,prado,Galaxy-A27 5G,6+128,Smartphones,374.0,309.0,-65.0,-17.38,baja
+1796148501_SV_siman_Galaxy-A37 5G_8+256,2026-12-01 12:08:21,SV,$,Siman,siman,Galaxy-A37 5G,8+256,Smartphones,469.0,535.0,66.0,14.07,subida
+1796148501_SV_prado_Galaxy-A37 5G_8+256,2026-12-01 12:08:21,SV,$,Prado,prado,Galaxy-A37 5G,8+256,Smartphones,534.0,459.01,-74.99,-14.04,baja
+1796148501_SV_prado_Galaxy S26 FE_8+256,2026-12-01 12:08:21,SV,$,Prado,prado,Galaxy S26 FE,8+256,Smartphones,895.01,899.01,4.0,0.45,subida
+1796148501_SV_prado_Galaxy S25 Ultra_12+256,2026-12-01 12:08:21,SV,$,Prado,prado,Galaxy S25 Ultra,12+256,Smartphones,1149.0,999.0,-150.0,-13.05,baja
+1796148501_SV_curacao_sv_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,199.0,159.0,-40.0,-20.1,baja
+1796148501_SV_curacao_sv_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,234.0,219.0,-15.0,-6.41,baja
+1796148501_SV_curacao_sv_Galaxy Tab A11+ Wifi (No Bookover)_6+128GB,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Galaxy Tab A11+ Wifi (No Bookover),6+128GB,Tablets,529.0,409.0,-120.0,-22.68,baja
+1796148501_SV_curacao_sv_Galaxy Tab A11+ 5G (No Bookcover)_6+128GB,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Galaxy Tab A11+ 5G (No Bookcover),6+128GB,Tablets,529.0,409.0,-120.0,-22.68,baja
+1796148501_SV_curacao_sv_Galaxy Tab S12+ WIFI (No Keyboard Inbox)_12+256,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Galaxy Tab S12+ WIFI (No Keyboard Inbox),12+256,Tablets,1689.0,1459.0,-230.0,-13.62,baja
+1796148501_SV_curacao_sv_Galaxy Tab S12Ultra WIFI (No Keyboard Inbox)_12+256,2026-12-01 12:08:21,SV,$,La Curacao,curacao_sv,Galaxy Tab S12Ultra WIFI (No Keyboard Inbox),12+256,Tablets,1969.0,1699.0,-270.0,-13.71,baja
+1796148501_SV_siman_Galaxy Buds 3FE_,2026-12-01 12:08:21,SV,$,Siman,siman,Galaxy Buds 3FE,,Wearables,109.0,159.0,50.0,45.87,subida
+1796148501_SV_siman_Galaxy Buds4 Pro_,2026-12-01 12:08:21,SV,$,Siman,siman,Galaxy Buds4 Pro,,Wearables,219.0,249.0,30.0,13.7,subida
+1796148501_SV_siman_Watch8 Classic 46mm BT_,2026-12-01 12:08:21,SV,$,Siman,siman,Watch8 Classic 46mm BT,,Wearables,479.0,529.0,50.0,10.44,subida
+1796148501_SV_siman_Watch8 44mm BT_,2026-12-01 12:08:21,SV,$,Siman,siman,Watch8 44mm BT,,Wearables,289.0,409.0,120.0,41.52,subida
