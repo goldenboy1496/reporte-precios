@@ -4,13 +4,12 @@
     "ultima_actualizacion": 1796230694.941077
   },
   "gallo": {
-    "estado": "corriendo",
-    "inicio": 1796230695.42376
+    "estado": "ok",
+    "ultima_actualizacion": 1796230768.5070534
   },
   "max": {
-    "estado": "ok",
-    "ultima_actualizacion": 1796220052.7254002,
-    "duracion_segundos": 47.3
+    "estado": "corriendo",
+    "inicio": 1796230768.802184
   },
   "diunsa": {
     "estado": "ok",
