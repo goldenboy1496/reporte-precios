@@ -43,8 +43,8 @@
     "duracion_segundos": 90.7
   },
   "walmart": {
-    "estado": "corriendo",
-    "inicio": 1796230820.4775083
+    "estado": "ok",
+    "ultima_actualizacion": 1796230825.0716338
   },
   "walmart_sv": {
     "estado": "ok",
