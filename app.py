@@ -142,6 +142,17 @@ def favicon():
     return "", 204
 
 
+@app.route("/version.json")
+def serve_version_json():
+    vpath = BASE_DIR / "version.json"
+    if vpath.exists():
+        try:
+            return jsonify(json.loads(vpath.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    return jsonify({"version": int(time.time()), "fecha": time.strftime("%d/%m/%Y %I:%M %p")})
+
+
 def get_auth_config():
     p = DATA_DIR / "usuarios.json"
     if not p.exists():

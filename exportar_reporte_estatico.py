@@ -127,6 +127,9 @@ def main():
     html = html.replace('badge-ultima-actualizacion">--</span>', f'badge-ultima-actualizacion">{fecha_hoy}</span>')
     html = html.replace('badge-ultima-actualizacion" style="background:rgba(16,185,129,0.12); color:var(--emerald); border:1px solid rgba(16,185,129,0.3); font-weight:700; letter-spacing:0.2px; display:inline-flex; align-items:center; gap:5px;">🕒 Última actualización: --</span>', f'badge-ultima-actualizacion" style="background:rgba(16,185,129,0.12); color:var(--emerald); border:1px solid rgba(16,185,129,0.3); font-weight:700; letter-spacing:0.2px; display:inline-flex; align-items:center; gap:5px;">🕒 Última actualización: {fecha_hoy}</span>')
 
+    # En el HTML estático, el botón hacia el Centro de Control apunta a control.html
+    html = html.replace('href="/control"', 'href="control.html"')
+
     # Guardar en reporte_web/index.html
     OUTPUT_WEB_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_WEB_FILE.write_text(html, encoding="utf-8")
@@ -140,6 +143,33 @@ def main():
     INDEX_ROOT = BASE_DIR / "index.html"
     INDEX_ROOT.write_text(html, encoding="utf-8")
     print(f"Generado {INDEX_ROOT} ({len(html)} bytes)")
+
+    # Compilar versión estática del Centro de Control v2 (control.html)
+    control_tpl = BASE_DIR / "templates" / "control.html"
+    if control_tpl.exists():
+        try:
+            import control as control_mod
+            build_ts = int(datetime.now().timestamp())
+            ctrl_html = control_tpl.read_text(encoding="utf-8")
+            ctrl_html = ctrl_html.replace("{% raw %}", "").replace("{% endraw %}", "")
+            ctrl_pkg = control_mod.compilar_paquete_estatico()
+            ctrl_json = json.dumps(ctrl_pkg, ensure_ascii=False).replace("</", "<\\/")
+            auth_safe = auth_config_json.replace("</", "<\\/")
+            ctrl_script = f"""
+<script>
+  window.AUTH_CONFIG = {auth_safe};
+  window.CONTROL_STATIC_DATA = {ctrl_json};
+  window.BUILD_TIMESTAMP = {build_ts};
+</script>
+"""
+            if "</head>" in ctrl_html:
+                ctrl_html = ctrl_html.replace("</head>", f"{ctrl_script}\n</head>", 1)
+            ctrl_html = ctrl_html.replace('href="/"', 'href="index.html"')
+            (OUTPUT_WEB_DIR / "control.html").write_text(ctrl_html, encoding="utf-8")
+            (BASE_DIR / "control.html").write_text(ctrl_html, encoding="utf-8")
+            print(f"Generado {BASE_DIR / 'control.html'} ({len(ctrl_html)} bytes)")
+        except Exception as e_ctrl:
+            print(f"[!] Aviso compilando control.html estático: {e_ctrl}")
 
     # Guardar version.json para detección de cambios remotos en GitHub Pages
     version_info = {

@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-Centro de Control de Precios: vista nueva en /control y su API (/api/v2/...).
-No modifica las rutas existentes del dashboard.
+Centro de Control de Precios: vista nueva en /control (y /control.html) y su API (/api/v2/...).
+Incluye soporte para Credisiman, cupones de descuento, edición de precios base,
+generación de PPTX y compilación estática para GitHub Pages.
 """
+import importlib
 import json
 import time
 from datetime import datetime
@@ -71,6 +73,7 @@ def _dias_en_desfase(pais, tol, actuales):
 
 def tablero(pais, tol=None):
     import matching
+    importlib.reload(matching)
     rep = matching.build_report(DATA_DIR, tolerancia_pct=tol, pais=pais)
     tol = (rep.get("resumen") or {}).get("tolerancia_pct", 5.0)
     rks = list((rep.get("retailers") or {}).keys())
@@ -86,12 +89,31 @@ def tablero(pais, tol=None):
                 celdas[rk] = None
                 continue
             gap = (p - base) / base * 100 if base else None
-            celdas[rk] = {"p": p, "gap": gap, "revisar": bool(gap is not None and abs(gap) >= UMBRAL_REVISAR),
-                          "color": f.get(rk + "_color"), "nombre": f.get(rk + "_nombre"), "url": f.get(rk + "_url")}
+            celdas[rk] = {
+                "p": p,
+                "p_pub": f.get(rk + "_precio_publicado"),
+                "gap": gap,
+                "revisar": bool(gap is not None and abs(gap) >= UMBRAL_REVISAR),
+                "color": f.get(rk + "_color"),
+                "nombre": f.get(rk + "_nombre"),
+                "url": f.get(rk + "_url"),
+                "cupon": f.get(rk + "_cupon"),
+                "credisiman": f.get(rk + "_precio_credisiman") or "",
+            }
             if base and gap is not None and abs(gap) < UMBRAL_REVISAR:
                 actuales[(rk, f["mobile"], str(f.get("memoria", "")))] = (p, base)
-        filas.append({"m": f["mobile"], "g": str(f.get("memoria", "")), "cat": f.get("categoria"),
-                      "fam": _familia(f["mobile"], f.get("categoria")), "base": base, "msrp": f.get("msrp"), "c": celdas})
+        filas.append({
+            "m": f["mobile"],
+            "g": str(f.get("memoria", "")),
+            "cat": f.get("categoria"),
+            "fam": _familia(f["mobile"], f.get("categoria")),
+            "base": base,
+            "base_custom": bool(f.get("mi_precio_personalizado")),
+            "mi_precio_cupon": f.get("mi_precio_cupon"),
+            "rrp": f.get("rrp"),
+            "msrp": f.get("msrp"),
+            "c": celdas,
+        })
     try:
         dias = _dias_en_desfase(pais, tol, actuales)
     except Exception:
@@ -108,13 +130,91 @@ def tablero(pais, tol=None):
         cands = [c for c in cands if isinstance(c, dict)]
         mejor = max(cands, key=lambda c: c.get("ultima_actualizacion", 0)) if cands else {}
         estado_tiendas[rk] = {"estado": mejor.get("estado"), "ts": mejor.get("ultima_actualizacion")}
-    return {"pais": pais, "pais_nombre": rep.get("pais_nombre"), "moneda": rep.get("moneda"), "tolerancia": tol,
-            "retailers": rep.get("retailers") or {}, "filas": filas, "estado_tiendas": estado_tiendas,
-            "sin_coincidencia": rep.get("sin_coincidencia") or {}, "umbral_revisar": UMBRAL_REVISAR,
-            "generado": time.time()}
+    return {
+        "pais": pais,
+        "pais_nombre": rep.get("pais_nombre"),
+        "bandera": rep.get("bandera", ""),
+        "moneda": rep.get("moneda"),
+        "tolerancia": tol,
+        "retailers": rep.get("retailers") or {},
+        "filas": filas,
+        "estado_tiendas": estado_tiendas,
+        "sin_coincidencia": rep.get("sin_coincidencia") or {},
+        "umbral_revisar": UMBRAL_REVISAR,
+        "cupones": rep.get("cupones") or [],
+        "generado": time.time(),
+    }
+
+
+def _series_compactas_pais(pais, dias=365):
+    """
+    Devuelve series por 'mobile|memoria' -> retailer -> [[fecha_str, precio], ...]
+    conservando solo primer punto, cambios de precio y último punto para mantener
+    el HTML estático liviano sin perder fidelidad en la gráfica escalonada.
+    """
+    raw = {}
+    for o in precios_db.observaciones_pais(pais, dias=dias):
+        key = f"{o['mobile']}|{o['memoria']}"
+        raw.setdefault(key, {}).setdefault(o["retailer"], []).append((o["fecha"], o["precio"]))
+
+    compact = {}
+    for key, por_ret in raw.items():
+        compact[key] = {}
+        for rk, pts in por_ret.items():
+            if not pts:
+                continue
+            out = [list(pts[0])]
+            for i in range(1, len(pts)):
+                if pts[i][1] != out[-1][1]:
+                    out.append(list(pts[i]))
+            if pts[-1][0] != out[-1][0]:
+                out.append(list(pts[-1]))
+            compact[key][rk] = out
+    return compact
+
+
+def compilar_paquete_estatico():
+    """Construye el bundle completo autocontenido para publicar control.html en GitHub Pages."""
+    import matching
+    import planificador
+
+    tableros = {}
+    eventos_por_pais = {}
+    series_por_pais = {}
+
+    for p in PAISES:
+        t = tablero(p)
+        try:
+            evs = precios_db.eventos(p, dias=365)
+        except Exception:
+            evs = []
+        # Guardar eventos completos una sola vez en eventos_por_pais; en tablero dejar vacío para no duplicar
+        t["eventos"] = []
+        tableros[p] = t
+        eventos_por_pais[p] = evs
+        try:
+            series_por_pais[p] = _series_compactas_pais(p, dias=365)
+        except Exception:
+            series_por_pais[p] = {}
+
+    try:
+        salud = precios_db.salud()
+        salud["planificador"] = planificador.estado()
+    except Exception:
+        salud = {"tiendas": [], "meta": {}, "totales": {}, "planificador": {}}
+
+    return {
+        "tableros": tableros,
+        "eventos": eventos_por_pais,
+        "series": series_por_pais,
+        "salud": salud,
+        "cupones": matching.load_cupones(DATA_DIR),
+        "generado": time.time(),
+    }
 
 
 @bp.route("/control")
+@bp.route("/control.html")
 def vista_control():
     return render_template("control.html")
 
@@ -140,7 +240,12 @@ def api_tablero():
 
 @bp.route("/api/v2/regional")
 def api_regional():
-    return jsonify({"paises": [tablero(p) for p in PAISES]})
+    t = request.args.get("tolerancia")
+    try:
+        tol = float(t) if t else None
+    except ValueError:
+        tol = None
+    return jsonify({"paises": [tablero(p, tol) for p in PAISES]})
 
 
 @bp.route("/api/v2/serie")

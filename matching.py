@@ -473,7 +473,7 @@ def load_retailer_csv(path: Path, nombre_col, precio_cols):
             precio = parse_price(row.get(col, ""))
             if precio is not None:
                 break
-        url = row.get("url", "").strip() if "url" in row else ""
+        url = (row.get("url", "") or row.get("link", "")).strip()
         precio_credisiman = row.get("precio_credisiman", "").strip() if "precio_credisiman" in row else ""
         mod = extract_model(nombre)
         cat_tipo = get_categoria(mod, nombre)

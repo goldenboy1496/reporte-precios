@@ -71,12 +71,9 @@ def main():
             except Exception as e_get:
                 print(f"  [Aviso] Timeout o error al cargar {url}: {e_get}")
 
-            # Esperar brevemente a que termine el challenge si aparece
-            for _ in range(5):
-                if "momento" in driver.title.lower() or "just a moment" in driver.title.lower():
-                    time.sleep(1)
-                else:
-                    break
+            if "momento" in driver.title.lower() or "just a moment" in driver.title.lower():
+                print(f"  [Bloqueo] Jetstereo muestra verificación de seguridad (Cloudflare) en {url}. Omitiendo para respetar el bloqueo.")
+                continue
 
             time.sleep(2)
             for _ in range(2):
@@ -140,6 +137,10 @@ def main():
                     print(f"  [Jetstereo OK] {nombre} -> L{precio:,.2f}")
         finally:
             driver.quit()
+
+    if not productos:
+        print("\n[!] Jetstereo no devolvió productos (posible verificación de seguridad/Cloudflare). No se sobrescribió el CSV anterior.")
+        sys.exit(1)
 
     df = pd.DataFrame(productos)
     data_dir = Path(r"C:\Users\Bryan Roblero\Documents\reporte\data")
