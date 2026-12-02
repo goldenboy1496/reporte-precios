@@ -1,50 +1,49 @@
 {
   "elektra": {
     "estado": "ok",
-    "ultima_actualizacion": 1796176806.535978,
-    "duracion_segundos": 4.0
+    "ultima_actualizacion": 1796216471.0933173,
+    "duracion_segundos": 12.4
   },
   "gallo": {
     "estado": "ok",
-    "ultima_actualizacion": 1796176949.6038451,
-    "duracion_segundos": 72.0
+    "ultima_actualizacion": 1796216590.390625,
+    "duracion_segundos": 70.9
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1796176876.5749483,
-    "duracion_segundos": 69.0
+    "ultima_actualizacion": 1796216518.3948805,
+    "duracion_segundos": 46.2
   },
   "diunsa": {
-    "estado": "error",
-    "ultima_actualizacion": 1796177353.642042,
-    "duracion_segundos": 41.9,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "estado": "ok",
+    "ultima_actualizacion": 1796216943.779843,
+    "duracion_segundos": 41.2
   },
   "elektra_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796177310.720507,
-    "duracion_segundos": 4.1
+    "ultima_actualizacion": 1796216901.5710816,
+    "duracion_segundos": 5.2
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1796177305.5364969,
-    "duracion_segundos": 52.5,
+    "ultima_actualizacion": 1796216895.314341,
+    "duracion_segundos": 51.3,
     "log": "El scraper termino sin productos (CSV vacio)"
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1796176972.2267437,
-    "duracion_segundos": 16.4
+    "ultima_actualizacion": 1796216611.5081563,
+    "duracion_segundos": 15.7
   },
   "curacao_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796177087.2398374,
-    "duracion_segundos": 113.9
+    "ultima_actualizacion": 1796216746.342115,
+    "duracion_segundos": 133.8
   },
   "prado": {
     "estado": "ok",
-    "ultima_actualizacion": 1796177246.769931,
-    "duracion_segundos": 158.5
+    "ultima_actualizacion": 1796216838.3864808,
+    "duracion_segundos": 91.0
   },
   "walmart": {
     "estado": "ok",
@@ -52,17 +51,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796177251.9745986,
-    "duracion_segundos": 4.1
+    "ultima_actualizacion": 1796216843.0124145,
+    "duracion_segundos": 3.6
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796177358.6959412,
+    "ultima_actualizacion": 1796216948.8040352,
     "duracion_segundos": 4.0
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1796176954.707274,
-    "duracion_segundos": 4.1
+    "ultima_actualizacion": 1796216594.7709048,
+    "duracion_segundos": 3.3
   }
 }

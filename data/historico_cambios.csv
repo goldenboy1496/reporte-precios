@@ -1150,3 +1150,28 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796177360_HN_elektra_hn_Galaxy S25 Ultra_12+256,2026-12-01 20:09:20,HN,L,Elektra HN,elektra_hn,Galaxy S25 Ultra,12+256,Smartphones,29799.0,30499.0,700.0,2.35,subida
 1796177360_HN_elektra_hn_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-01 20:09:20,HN,L,Elektra HN,elektra_hn,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,4499.0,3999.0,-500.0,-11.11,baja
 1796177360_HN_elektra_hn_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-01 20:09:20,HN,L,Elektra HN,elektra_hn,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,5899.0,5999.0,100.0,1.7,subida
+1796216950_GT_elektra_Galaxy-A17_4+128,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy-A17,4+128,Smartphones,1959.0,1895.0,-64.0,-3.27,baja
+1796216950_GT_elektra_Galaxy-A17_8+256,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy-A17,8+256,Smartphones,3099.0,2689.0,-410.0,-13.23,baja
+1796216950_GT_walmart_Galaxy-A17_8+256,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy-A17,8+256,Smartphones,2204.02,2249.0,44.98,2.04,subida
+1796216950_GT_walmart_Galaxy-A27 5G_6+128,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy-A27 5G,6+128,Smartphones,2449.02,2939.02,490.0,20.01,subida
+1796216950_GT_walmart_Galaxy-A27 5G_8+256,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy-A27 5G,8+256,Smartphones,3111.5,3175.0,63.5,2.04,subida
+1796216950_GT_elektra_Galaxy-A37 5G_8+256,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy-A37 5G,8+256,Smartphones,3999.0,3689.0,-310.0,-7.75,baja
+1796216950_GT_walmart_Galaxy-A37 5G_8+256,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy-A37 5G,8+256,Smartphones,3180.1,3245.0,64.9,2.04,subida
+1796216950_GT_elektra_Galaxy-A57 5G_8+256,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy-A57 5G,8+256,Smartphones,4699.0,3989.0,-710.0,-15.11,baja
+1796216950_GT_walmart_Galaxy S26_12+256,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy S26,12+256,Smartphones,7539.9,7595.0,55.1,0.73,subida
+1796216950_GT_elektra_Galaxy S25 Ultra_12+256,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy S25 Ultra,12+256,Smartphones,7519.0,6389.0,-1130.0,-15.03,baja
+1796216950_GT_walmart_Galaxy S26+_12+256,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy S26+,12+256,Smartphones,6859.02,11363.1,4504.08,65.67,subida
+1796216950_GT_elektra_Galaxy S26 Ultra_256GB,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy S26 Ultra,256GB,Smartphones,9999.0,8889.0,-1110.0,-11.1,baja
+1796216950_GT_walmart_Galaxy S26 Ultra_256GB,2026-12-02 07:09:10,GT,Q,Walmart,walmart,Galaxy S26 Ultra,256GB,Smartphones,9207.1,10775.1,1568.0,17.03,subida
+1796216950_GT_elektra_Galaxy S26 Ultra_12+512GB,2026-12-02 07:09:10,GT,Q,Elektra,elektra,Galaxy S26 Ultra,12+512GB,Smartphones,13399.0,11989.0,-1410.0,-10.52,baja
+1796216950_SV_walmart_sv_Galaxy-A07s_4+128,2026-12-02 07:09:10,SV,$,Walmart,walmart_sv,Galaxy-A07s,4+128,Smartphones,220.0,212.0,-8.0,-3.64,baja
+1796216950_SV_walmart_sv_Galaxy-A08_4+128,2026-12-02 07:09:10,SV,$,Walmart,walmart_sv,Galaxy-A08,4+128,Smartphones,234.22,239.0,4.78,2.04,subida
+1796216950_SV_walmart_sv_Galaxy S26+_12+256,2026-12-02 07:09:10,SV,$,Walmart,walmart_sv,Galaxy S26+,12+256,Smartphones,1159.34,1183.0,23.66,2.04,subida
+1796216950_SV_walmart_sv_Galaxy S26 Ultra_256GB,2026-12-02 07:09:10,SV,$,Walmart,walmart_sv,Galaxy S26 Ultra,256GB,Smartphones,1196.58,1530.0,333.42,27.86,subida
+1796216950_SV_walmart_sv_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-02 07:09:10,SV,$,Walmart,walmart_sv,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,196.0,225.01,29.01,14.8,subida
+1796216950_SV_curacao_sv_Galaxy Tab S10 FE Wifi (Book Cover  Inbox)_128GB,2026-12-02 07:09:10,SV,$,La Curacao,curacao_sv,Galaxy Tab S10 FE Wifi (Book Cover  Inbox),128GB,Tablets,409.0,559.0,150.0,36.67,subida
+1796216950_HN_walmart_hn_Galaxy-A17_4+128,2026-12-02 07:09:10,HN,L,Walmart,walmart_hn,Galaxy-A17,4+128,Smartphones,4601.1,4695.0,93.9,2.04,subida
+1796216950_HN_walmart_hn_Galaxy-A27 5G_6+128,2026-12-02 07:09:10,HN,L,Walmart,walmart_hn,Galaxy-A27 5G,6+128,Smartphones,8815.1,8995.0,179.9,2.04,subida
+1796216950_HN_walmart_hn_Galaxy-A37 5G_8+256,2026-12-02 07:09:10,HN,L,Walmart,walmart_hn,Galaxy-A37 5G,8+256,Smartphones,10187.1,10395.0,207.9,2.04,subida
+1796216950_HN_walmart_hn_Galaxy-A57 5G_8+256,2026-12-02 07:09:10,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,8+256,Smartphones,16655.1,11795.0,-4860.1,-29.18,baja
+1796216950_HN_walmart_hn_Galaxy-A57 5G_12+512,2026-12-02 07:09:10,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,12+512,Smartphones,14695.1,14995.0,299.9,2.04,subida
