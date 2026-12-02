@@ -8,8 +8,8 @@
     "ultima_actualizacion": 1796230768.5070534
   },
   "max": {
-    "estado": "corriendo",
-    "inicio": 1796230768.802184
+    "estado": "ok",
+    "ultima_actualizacion": 1796230820.1761045
   },
   "diunsa": {
     "estado": "ok",
@@ -43,8 +43,8 @@
     "duracion_segundos": 90.7
   },
   "walmart": {
-    "estado": "ok",
-    "ultima_actualizacion": 1795022759.9421415
+    "estado": "corriendo",
+    "inicio": 1796230820.4775083
   },
   "walmart_sv": {
     "estado": "ok",
