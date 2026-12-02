@@ -18814,5 +18814,21 @@
     "diferencia": 299.9,
     "pct_cambio": 2.04,
     "tipo": "subida"
+  },
+  {
+    "id": "1796238772_SV_siman_Galaxy S26 Ultra_256GB",
+    "fecha": "2026-12-02 13:12:52",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Siman",
+    "retailer_key": "siman",
+    "mobile": "Galaxy S26 Ultra",
+    "memoria": "256GB",
+    "categoria": "Smartphones",
+    "precio_anterior": 1199.0,
+    "precio_nuevo": 1329.0,
+    "diferencia": 130.0,
+    "pct_cambio": 10.84,
+    "tipo": "subida"
   }
 ]
