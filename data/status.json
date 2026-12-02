@@ -1,48 +1,48 @@
 {
   "elektra": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238257.1513636,
-    "duracion_segundos": 17.0
+    "ultima_actualizacion": 1796254286.858322,
+    "duracion_segundos": 17.6
   },
   "gallo": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238402.258448,
-    "duracion_segundos": 73.3
+    "ultima_actualizacion": 1796254416.745302,
+    "duracion_segundos": 74.2
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238327.8848736,
-    "duracion_segundos": 69.6
+    "ultima_actualizacion": 1796254341.4864297,
+    "duracion_segundos": 53.6
   },
   "diunsa": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238765.604775,
-    "duracion_segundos": 43.7
+    "ultima_actualizacion": 1796254751.690159,
+    "duracion_segundos": 46.3
   },
   "elektra_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238720.8219476,
-    "duracion_segundos": 6.1
+    "ultima_actualizacion": 1796254704.2848446,
+    "duracion_segundos": 6.6
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1796238713.6752586,
-    "duracion_segundos": 55.1,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "ultima_actualizacion": 1796254696.6417174,
+    "duracion_segundos": 24.8,
+    "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior."
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238422.6271114,
-    "duracion_segundos": 13.7
+    "ultima_actualizacion": 1796254435.7470345,
+    "duracion_segundos": 12.1
   },
   "curacao_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238559.4299002,
-    "duracion_segundos": 135.8
+    "ultima_actualizacion": 1796254572.386433,
+    "duracion_segundos": 135.6
   },
   "prado": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238652.4876492,
+    "ultima_actualizacion": 1796254665.4149616,
     "duracion_segundos": 92.0
   },
   "walmart": {
@@ -51,17 +51,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238657.496468,
-    "duracion_segundos": 3.9
+    "ultima_actualizacion": 1796254670.8219576,
+    "duracion_segundos": 4.3
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238770.1445704,
-    "duracion_segundos": 3.5
+    "ultima_actualizacion": 1796254756.868168,
+    "duracion_segundos": 4.1
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1796238407.8634286,
-    "duracion_segundos": 4.5
+    "ultima_actualizacion": 1796254422.5697415,
+    "duracion_segundos": 4.8
   }
 }
