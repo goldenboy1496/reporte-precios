@@ -19582,5 +19582,53 @@
     "diferencia": -1223.94,
     "pct_cambio": -51.58,
     "tipo": "baja"
+  },
+  {
+    "id": "1796335718_GT_max_Galaxy S10lite WIFI (No Book Cover)_6+128GB",
+    "fecha": "2026-12-03 16:08:38",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy S10lite WIFI (No Book Cover)",
+    "memoria": "6+128GB",
+    "categoria": "Tablets",
+    "precio_anterior": 3295.0,
+    "precio_nuevo": 2899.0,
+    "diferencia": -396.0,
+    "pct_cambio": -12.02,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796335718_GT_max_Galaxy S10lite WIFI (Book Cover Inbox)_6+128GB",
+    "fecha": "2026-12-03 16:08:38",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy S10lite WIFI (Book Cover Inbox)",
+    "memoria": "6+128GB",
+    "categoria": "Tablets",
+    "precio_anterior": 3295.0,
+    "precio_nuevo": 2899.0,
+    "diferencia": -396.0,
+    "pct_cambio": -12.02,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796335718_HN_walmart_hn_Galaxy S26 Ultra_12+512GB",
+    "fecha": "2026-12-03 16:08:38",
+    "pais": "HN",
+    "moneda": "L",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_hn",
+    "mobile": "Galaxy S26 Ultra",
+    "memoria": "12+512GB",
+    "categoria": "Smartphones",
+    "precio_anterior": 30065.15,
+    "precio_nuevo": 30995.0,
+    "diferencia": 929.85,
+    "pct_cambio": 3.09,
+    "tipo": "subida"
   }
 ]
