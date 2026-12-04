@@ -1,50 +1,49 @@
 {
   "elektra": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335228.716433,
-    "duracion_segundos": 24.8
+    "ultima_actualizacion": 1796349616.8724136,
+    "duracion_segundos": 13.8
   },
   "gallo": {
-    "estado": "error",
-    "ultima_actualizacion": 1796335358.7576468,
-    "duracion_segundos": 41.4,
-    "log": "Iniciando Gallo más Gallo en modo silencioso (headless)...\n  [Aviso] Timeout o error al cargar: Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: Unable to receive message from renderer\n  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff79bc02c85]\n\t(No symbol) [0x7ff79bb04b20]\n\t(No symbol) [0x7ff79b974313]\n\t(No symbol) [0x7ff79bec7fc5]\n\t(No symbol) [0x7ff79bec7a7b]\n\t(No symbol) [0x7ff79b966e1d]\n\t(No symbol) [0x7ff79b967e5f]\n\t(No symbol) [0x7ff79c1482da]\n\t(No symbol) [0x7ff79b97a56d]\n\t(No symbol) [0x7ff79b97b08a]\n\t(No symbol) [0x7ff79b9683bc]\n\t(No symbol) [0x7ff79b979e80]\n\t(No symbol) [0x7ff79b9a86f7]\n\t(No symbol) [0x7ff79b98d3f1]\n\t(No symbol) [0x7ff79b98e723]\n\t(No symbol) [0x7ff79c066cdf]\n\t(No symbol) [0x7ff79c0883b8]\n\t(No symbol) [0x7ff79c07ca88]\n\t(No symbol) [0x7ff79bd2aede]\n\t(No symbol) [0x7ff79bb14003]\n\t(No symbol) [0x7ff79bb0ebd4]\n\t(No symbol) [0x7ff79bb0ed64]\n\t(No symbol) [0x7ff79baf796c]\n\t(No symbol) [0x7fff9e71dda7]\n\t(No symbol) [0x7fff9f1f9c5c]\n\n\n^^^^^^^^^^\n  File \"C:\\Users\\Bryan Roblero\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\webdriver.py\", line 458, in execute\n    self.error_handler.check_response(response)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\Bryan Roblero\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\errorhandler.py\", line 233, in check_response\n    raise exception_class(message, screen, stacktrace)\nselenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff79bc02c85]\n\t(No symbol) [0x7ff79bb04b20]\n\t(No symbol) [0x7ff79bec968d]\n\t(No symbol) [0x7ff79b98d1e6]\n\t(No symbol) [0x7ff79b99f4d2]\n\t(No symbol) [0x7ff79b99d353]\n\t(No symbol) [0x7ff79b99cebc]\n\t(No symbol) [0x7ff79b95dfcb]\n\t(No symbol) [0x7ff79b95e1a2]\n\t(No symbol) [0x7ff79b95e3c5]\n\t(No symbol) [0x7ff79c066cdf]\n\t(No symbol) [0x7ff79c0883b8]\n\t(No symbol) [0x7ff79c07ca88]\n\t(No symbol) [0x7ff79bd2aede]\n\t(No symbol) [0x7ff79bb14003]\n\t(No symbol) [0x7ff79c12eee3]\n\t(No symbol) [0x7ff79b95d024]\n\t(No symbol) [0x7ff79c0db56f]\n\t(No symbol) [0x7fff9e71dda7]\n\t(No symbol) [0x7fff9f1f9c5c]"
+    "estado": "ok",
+    "ultima_actualizacion": 1796349751.9258537,
+    "duracion_segundos": 71.3
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335316.3084261,
-    "duracion_segundos": 86.5
+    "ultima_actualizacion": 1796349679.5882204,
+    "duracion_segundos": 61.6
   },
   "diunsa": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335709.906906,
-    "duracion_segundos": 50.2
+    "ultima_actualizacion": 1796350071.235583,
+    "duracion_segundos": 45.1
   },
   "elektra_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335658.6094816,
-    "duracion_segundos": 6.9
+    "ultima_actualizacion": 1796350025.0429487,
+    "duracion_segundos": 3.4
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1796335650.642848,
-    "duracion_segundos": 19.4,
+    "ultima_actualizacion": 1796350020.587004,
+    "duracion_segundos": 15.3,
     "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior."
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335378.849584,
-    "duracion_segundos": 12.5
+    "ultima_actualizacion": 1796349772.1381924,
+    "duracion_segundos": 14.7
   },
   "curacao_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335520.296071,
-    "duracion_segundos": 140.3
+    "ultima_actualizacion": 1796349907.9204197,
+    "duracion_segundos": 134.7
   },
   "prado": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335622.9764118,
-    "duracion_segundos": 101.6
+    "ultima_actualizacion": 1796349998.1863582,
+    "duracion_segundos": 89.2
   },
   "walmart": {
     "estado": "ok",
@@ -52,17 +51,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335630.2362118,
-    "duracion_segundos": 6.2
+    "ultima_actualizacion": 1796350004.256381,
+    "duracion_segundos": 5.0
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335716.0587227,
-    "duracion_segundos": 5.1
+    "ultima_actualizacion": 1796350077.0740833,
+    "duracion_segundos": 4.8
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1796335365.255117,
-    "duracion_segundos": 5.4
+    "ultima_actualizacion": 1796349756.340303,
+    "duracion_segundos": 3.4
   }
 }
