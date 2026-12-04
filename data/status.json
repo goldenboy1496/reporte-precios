@@ -1,49 +1,50 @@
 {
   "elektra": {
     "estado": "ok",
-    "ultima_actualizacion": 1796392804.1707473,
-    "duracion_segundos": 2.4
+    "ultima_actualizacion": 1796409669.5107436,
+    "duracion_segundos": 13.7
   },
   "gallo": {
     "estado": "ok",
-    "ultima_actualizacion": 1796392928.9713943,
-    "duracion_segundos": 72.1
+    "ultima_actualizacion": 1796409812.8885567,
+    "duracion_segundos": 75.9
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1796392855.829871,
-    "duracion_segundos": 50.6
+    "ultima_actualizacion": 1796409735.889816,
+    "duracion_segundos": 65.3
   },
   "diunsa": {
-    "estado": "ok",
-    "ultima_actualizacion": 1796393252.9547753,
-    "duracion_segundos": 44.9
+    "estado": "error",
+    "ultima_actualizacion": 1796410538.2656283,
+    "duracion_segundos": 426.0,
+    "log": "Iniciando scraping de Diunsa Honduras (Modo: Invisible)...\nConsultando Diunsa: https://www.diunsa.hn/smartphones/samsung ...\n\n8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\webdriver.py\", line 458, in execute\n    self.error_handler.check_response(response)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\Bryan Roblero\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\errorhandler.py\", line 233, in check_response\n    raise exception_class(message, screen, stacktrace)\nselenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff759362c85]\n\t(No symbol) [0x7ff759264b20]\n\t(No symbol) [0x7ff7590d4313]\n\t(No symbol) [0x7ff7590c871f]\n\t(No symbol) [0x7ff7590da93d]\n\t(No symbol) [0x7ff759103f76]\n\t(No symbol) [0x7ff75910828f]\n\t(No symbol) [0x7ff7590ed3f1]\n\t(No symbol) [0x7ff7590ee723]\n\t(No symbol) [0x7ff7597c6cdf]\n\t(No symbol) [0x7ff7597e83b8]\n\t(No symbol) [0x7ff7597dca88]\n\t(No symbol) [0x7ff75948aede]\n\t(No symbol) [0x7ff759274003]\n\t(No symbol) [0x7ff75926ebd4]\n\t(No symbol) [0x7ff75926ed64]\n\t(No symbol) [0x7ff75925796c]\n\t(No symbol) [0x7fff9e71dda7]\n\t(No symbol) [0x7fff9f1f9c5c]"
   },
   "elektra_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796393207.0040984,
-    "duracion_segundos": 6.4
+    "ultima_actualizacion": 1796410111.247215,
+    "duracion_segundos": 8.2
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1796393199.5543346,
-    "duracion_segundos": 15.0,
-    "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior."
+    "ultima_actualizacion": 1796410101.957745,
+    "duracion_segundos": 18.2,
+    "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificación de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificación de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificación de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificación de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolvió productos (posible verificación de seguridad/Cloudflare). No se sobrescribió el CSV anterior."
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1796392950.1526666,
-    "duracion_segundos": 15.7
+    "ultima_actualizacion": 1796409841.0962842,
+    "duracion_segundos": 18.4
   },
   "curacao_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796393086.4585383,
-    "duracion_segundos": 135.2
+    "ultima_actualizacion": 1796409979.2653904,
+    "duracion_segundos": 137.1
   },
   "prado": {
     "estado": "ok",
-    "ultima_actualizacion": 1796393178.4999762,
-    "duracion_segundos": 91.0
+    "ultima_actualizacion": 1796410076.339829,
+    "duracion_segundos": 96.0
   },
   "walmart": {
     "estado": "ok",
@@ -51,17 +52,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1796393183.48127,
-    "duracion_segundos": 3.9
+    "ultima_actualizacion": 1796410082.659894,
+    "duracion_segundos": 5.2
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1796393258.7062292,
-    "duracion_segundos": 4.7
+    "ultima_actualizacion": 1796410544.440757,
+    "duracion_segundos": 5.1
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1796392933.4025664,
-    "duracion_segundos": 3.4
+    "ultima_actualizacion": 1796409821.5519798,
+    "duracion_segundos": 7.6
   }
 }

@@ -19742,5 +19742,37 @@
     "diferencia": 2000.0,
     "pct_cambio": 16.68,
     "tipo": "subida"
+  },
+  {
+    "id": "1796410547_GT_walmart_Galaxy-A57 5G_8+256",
+    "fecha": "2026-12-04 12:55:47",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Walmart",
+    "retailer_key": "walmart",
+    "mobile": "Galaxy-A57 5G",
+    "memoria": "8+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 4995.0,
+    "precio_nuevo": 4895.1,
+    "diferencia": -99.9,
+    "pct_cambio": -2.0,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796410547_GT_walmart_Galaxy S26_12+256",
+    "fecha": "2026-12-04 12:55:47",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Walmart",
+    "retailer_key": "walmart",
+    "mobile": "Galaxy S26",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 7595.0,
+    "precio_nuevo": 7476.6,
+    "diferencia": -118.4,
+    "pct_cambio": -1.56,
+    "tipo": "baja"
   }
 ]
