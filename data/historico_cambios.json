@@ -20558,5 +20558,21 @@
     "diferencia": -1600.0,
     "pct_cambio": -5.23,
     "tipo": "baja"
+  },
+  {
+    "id": "1796673905_SV_siman_Galaxy-A57 5G_12+512",
+    "fecha": "2026-12-07 14:05:05",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Siman",
+    "retailer_key": "siman",
+    "mobile": "Galaxy-A57 5G",
+    "memoria": "12+512",
+    "categoria": "Smartphones",
+    "precio_anterior": 809.0,
+    "precio_nuevo": 819.0,
+    "diferencia": 10.0,
+    "pct_cambio": 1.24,
+    "tipo": "subida"
   }
 ]
