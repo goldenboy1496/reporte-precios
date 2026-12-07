@@ -20574,5 +20574,37 @@
     "diferencia": 10.0,
     "pct_cambio": 1.24,
     "tipo": "subida"
+  },
+  {
+    "id": "1796686591_GT_elektra_Watch7 40mm_",
+    "fecha": "2026-12-07 17:36:31",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Elektra",
+    "retailer_key": "elektra",
+    "mobile": "Watch7 40mm",
+    "memoria": "",
+    "categoria": "Wearables",
+    "precio_anterior": 1699.0,
+    "precio_nuevo": 1299.0,
+    "diferencia": -400.0,
+    "pct_cambio": -23.54,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796686592_SV_walmart_sv_Galaxy-A57 5G_8+256",
+    "fecha": "2026-12-07 17:36:32",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_sv",
+    "mobile": "Galaxy-A57 5G",
+    "memoria": "8+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 499.0,
+    "precio_nuevo": 511.0,
+    "diferencia": 12.0,
+    "pct_cambio": 2.4,
+    "tipo": "subida"
   }
 ]
