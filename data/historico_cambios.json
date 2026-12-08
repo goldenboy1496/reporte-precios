@@ -20606,5 +20606,37 @@
     "diferencia": 12.0,
     "pct_cambio": 2.4,
     "tipo": "subida"
+  },
+  {
+    "id": "1796695726_GT_walmart_Galaxy S26_12+256",
+    "fecha": "2026-12-07 20:08:46",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Walmart",
+    "retailer_key": "walmart",
+    "mobile": "Galaxy S26",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 7539.9,
+    "precio_nuevo": 7476.6,
+    "diferencia": -63.3,
+    "pct_cambio": -0.84,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796695726_GT_walmart_Galaxy S26 Ultra_12+512GB",
+    "fecha": "2026-12-07 20:08:46",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Walmart",
+    "retailer_key": "walmart",
+    "mobile": "Galaxy S26 Ultra",
+    "memoria": "12+512GB",
+    "categoria": "Smartphones",
+    "precio_anterior": 9745.0,
+    "precio_nuevo": 15495.0,
+    "diferencia": 5750.0,
+    "pct_cambio": 59.0,
+    "tipo": "subida"
   }
 ]
