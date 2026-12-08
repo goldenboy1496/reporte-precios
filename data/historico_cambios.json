@@ -20638,5 +20638,37 @@
     "diferencia": 5750.0,
     "pct_cambio": 59.0,
     "tipo": "subida"
+  },
+  {
+    "id": "1796735335_GT_walmart_Galaxy S26_12+256",
+    "fecha": "2026-12-08 07:08:55",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Walmart",
+    "retailer_key": "walmart",
+    "mobile": "Galaxy S26",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 7476.6,
+    "precio_nuevo": 7539.9,
+    "diferencia": 63.3,
+    "pct_cambio": 0.85,
+    "tipo": "subida"
+  },
+  {
+    "id": "1796735335_GT_elektra_Galaxy Tab S10 FE+ WIFI (Book Cover Inbox)_128GB",
+    "fecha": "2026-12-08 07:08:55",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Elektra",
+    "retailer_key": "elektra",
+    "mobile": "Galaxy Tab S10 FE+ WIFI (Book Cover Inbox)",
+    "memoria": "128GB",
+    "categoria": "Tablets",
+    "precio_anterior": 2999.0,
+    "precio_nuevo": 3099.0,
+    "diferencia": 100.0,
+    "pct_cambio": 3.33,
+    "tipo": "subida"
   }
 ]

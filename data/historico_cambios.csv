@@ -1289,3 +1289,5 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796686592_SV_walmart_sv_Galaxy-A57 5G_8+256,2026-12-07 17:36:32,SV,$,Walmart,walmart_sv,Galaxy-A57 5G,8+256,Smartphones,499.0,511.0,12.0,2.4,subida
 1796695726_GT_walmart_Galaxy S26_12+256,2026-12-07 20:08:46,GT,Q,Walmart,walmart,Galaxy S26,12+256,Smartphones,7539.9,7476.6,-63.3,-0.84,baja
 1796695726_GT_walmart_Galaxy S26 Ultra_12+512GB,2026-12-07 20:08:46,GT,Q,Walmart,walmart,Galaxy S26 Ultra,12+512GB,Smartphones,9745.0,15495.0,5750.0,59.0,subida
+1796735335_GT_walmart_Galaxy S26_12+256,2026-12-08 07:08:55,GT,Q,Walmart,walmart,Galaxy S26,12+256,Smartphones,7476.6,7539.9,63.3,0.85,subida
+1796735335_GT_elektra_Galaxy Tab S10 FE+ WIFI (Book Cover Inbox)_128GB,2026-12-08 07:08:55,GT,Q,Elektra,elektra,Galaxy Tab S10 FE+ WIFI (Book Cover Inbox),128GB,Tablets,2999.0,3099.0,100.0,3.33,subida

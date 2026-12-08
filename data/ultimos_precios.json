@@ -158,7 +158,7 @@
   "GT|walmart|Galaxy-A57 5G|8+128": 4299.0,
   "GT|walmart|Galaxy-A57 5G|8+256": 4307.1,
   "GT|walmart|Galaxy-A57 5G|12+512": 6595.0,
-  "GT|walmart|Galaxy S26|12+256": 7476.6,
+  "GT|walmart|Galaxy S26|12+256": 7539.9,
   "GT|walmart|Galaxy S25 Ultra|12+256": 5819.03,
   "GT|walmart|Galaxy S26+|12+256": 6859.02,
   "GT|walmart|Galaxy S26 Ultra|12+512GB": 15495.0,
@@ -283,7 +283,7 @@
   "GT|elektra|Galaxy Tab A11+ Wifi|6+128GB": 1999.0,
   "GT|elektra|Galaxy S10lite WIFI|6+128GB": 1999.0,
   "GT|elektra|Galaxy Tab S10 FE Wifi (Book Cover  Inbox)|128GB": 3499.0,
-  "GT|elektra|Galaxy Tab S10 FE+ WIFI (Book Cover Inbox)|128GB": 2999.0,
+  "GT|elektra|Galaxy Tab S10 FE+ WIFI (Book Cover Inbox)|128GB": 3099.0,
   "GT|elektra|Buds Core|SM-R410": 379.0,
   "GT|elektra|Galaxy Buds 3FE|SM-R420": 899.0,
   "GT|elektra|Galaxy Buds 3 [Jelly]|SM-R530": 749.0,
@@ -474,5 +474,6 @@
   "GT|walmart|Galaxy Watch Ultra Refresh|": 3499.0,
   "GT|max|Galaxy S25 Ultra|12+512GB": 12995.0,
   "SV|prado|Galaxy-A08|4+128": 249.0,
-  "SV|prado|Galaxy-A18|4+128": 294.0
+  "SV|prado|Galaxy-A18|4+128": 294.0,
+  "GT|walmart|Galaxy-A07s|4+128": 1499.0
 }
