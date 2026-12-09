@@ -21470,5 +21470,21 @@
     "diferencia": 6595.0,
     "pct_cambio": 188.43,
     "tipo": "subida"
+  },
+  {
+    "id": "1796848587_GT_max_Watch7 40mm_",
+    "fecha": "2026-12-09 14:36:27",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Watch7 40mm",
+    "memoria": "",
+    "categoria": "Wearables",
+    "precio_anterior": 1599.0,
+    "precio_nuevo": 996.0,
+    "diferencia": -603.0,
+    "pct_cambio": -37.71,
+    "tipo": "baja"
   }
 ]

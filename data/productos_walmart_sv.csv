@@ -1,9 +1,9 @@
 id,nombre,precio,precio_num,precio_venta,url
 128266,Samsung Galaxy A08 4 128gb Gris,$ 236.18,236.18,$236.18,https://www.walmart.com.sv/samsung-galaxy-a08-4-128gb-gris-sv9483-5-3/p
 118002,Tablet Samsung Galaxy A11+ Wifi 128GB,$ 329.00,329.0,$329.00,https://www.walmart.com.sv/samsung-tab-wifi-galaxy-a11-128gb-sv6345-5-4/p
+128103,Celular Samsung Galaxy A27 6 128gb Negro,$ 381.22,381.22,$381.22,https://www.walmart.com.sv/celular-samsung-galaxy-a27-6-128gb-negro-sv6557-5-4/p
 128237,Celular Samsung Galaxy A18 4 128gb Negro,$ 290.00,290.0,$290.00,https://www.walmart.com.sv/celular-samsung-galaxy-a18-4-128gb-negro-sv6723-5-0/p
 128229,Celular Samsung Galaxy A18 4 128gb Silve,$ 290.00,290.0,$290.00,https://www.walmart.com.sv/celular-samsung-galaxy-a18-4-128gb-silve-sv1135-5-6/p
-128103,Celular Samsung Galaxy A27 6 128gb Negro,$ 381.22,381.22,$381.22,https://www.walmart.com.sv/celular-samsung-galaxy-a27-6-128gb-negro-sv6557-5-4/p
 121825,Celular Samsung GALAXY A27 5G 5G 8GB RAM 256GB de Almacenamiento,$ 428.00,428.0,$428.00,https://www.walmart.com.sv/samsung-celular-a27-8-256gb-sv3179-5-1/p
 129153,Celular Samsung Galaxy A57 5G 8 GB RAM 256 GB de almacenamiento,$ 511.00,511.0,$511.00,https://www.walmart.com.sv/celular-samsung-galaxy-a57-12-256gb-blue-sv5444-5-6/p
 131102,Celular Samsung Galaxy A08 LTE 4 GB RAM 128 GB de almacenamiento Plateado,$ 220.00,220.0,$220.00,https://www.walmart.com.sv/samsung-a07-s-lte-4-128gb-black-4/p
@@ -36,6 +36,6 @@ id,nombre,precio,precio_num,precio_venta,url
 124667,Celular Samsung SAMS A27 128 4G 6 GB RAM 128GB de Almacenamiento,$ 331.00,331.0,$331.00,https://www.walmart.com.sv/celular-samsung-a27-6-128gb-1/p
 121831,Celular Samsung A27 con 6 GB de RAM y 128 GB de almacenamiento,$ 308.70,308.7,$308.70,https://www.walmart.com.sv/samsung-celular-a27-6-128gb-sv581-5-8/p
 126022,Celular Samsung SM A37 256GB 4G 8GB RAM 256GB de Almacenamiento Blanco,$ 448.00,448.0,$448.00,https://www.walmart.com.sv/samsung-celular-a37-8-256gb-sv9388-5-0/p
-113867,"SmartWatch Samsung Watch 8 44 44 mm WiFi, bluetooth",$ 285.00,285.0,$285.00,https://www.walmart.com.sv/reloj-samsung-watch8-40mm-colores-surtidos-1/p
 113873,"SmartWatch Samsung Watch 8 40MM 40 mm WiFi, bluetooth",$ 169.00,169.0,$169.00,https://www.walmart.com.sv/reloj-samsung-watch8-44mm-colores-surtidos-1/p
+113867,"SmartWatch Samsung Watch 8 44 44 mm WiFi, bluetooth",$ 285.00,285.0,$285.00,https://www.walmart.com.sv/reloj-samsung-watch8-40mm-colores-surtidos-1/p
 126599,"SmartWatch Samsung SML350NZKALTA 44 mm WiFi, bluetooth",$ 449.00,449.0,$449.00,https://www.walmart.com.sv/watch-sams-9-44mm-sv3421-5-4/p
