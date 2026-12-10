@@ -21486,5 +21486,53 @@
     "diferencia": -603.0,
     "pct_cambio": -37.71,
     "tipo": "baja"
+  },
+  {
+    "id": "1796862938_GT_max_Galaxy Buds 3FE_",
+    "fecha": "2026-12-09 18:35:38",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy Buds 3FE",
+    "memoria": "",
+    "categoria": "Wearables",
+    "precio_anterior": 1196.0,
+    "precio_nuevo": 996.0,
+    "diferencia": -200.0,
+    "pct_cambio": -16.72,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796862938_GT_max_Galaxy Buds4 Pro_",
+    "fecha": "2026-12-09 18:35:38",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy Buds4 Pro",
+    "memoria": "",
+    "categoria": "Wearables",
+    "precio_anterior": 1796.0,
+    "precio_nuevo": 1696.0,
+    "diferencia": -100.0,
+    "pct_cambio": -5.57,
+    "tipo": "baja"
+  },
+  {
+    "id": "1796862938_SV_curacao_sv_Galaxy-A07_4+128",
+    "fecha": "2026-12-09 18:35:38",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "La Curacao",
+    "retailer_key": "curacao_sv",
+    "mobile": "Galaxy-A07",
+    "memoria": "4+128",
+    "categoria": "Smartphones",
+    "precio_anterior": 139.0,
+    "precio_nuevo": 153.0,
+    "diferencia": 14.0,
+    "pct_cambio": 10.07,
+    "tipo": "subida"
   }
 ]

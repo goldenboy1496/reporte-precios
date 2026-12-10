@@ -1342,3 +1342,6 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796834420_HN_walmart_hn_Watch8 44mm BT_,2026-12-09 10:40:20,HN,L,Walmart,walmart_hn,Watch8 44mm BT,,Wearables,7000.0,5000.0,-2000.0,-28.57,baja
 1796834420_HN_walmart_hn_Watch8 40mm BT_,2026-12-09 10:40:20,HN,L,Walmart,walmart_hn,Watch8 40mm BT,,Wearables,3500.0,10095.0,6595.0,188.43,subida
 1796848587_GT_max_Watch7 40mm_,2026-12-09 14:36:27,GT,Q,MAX,max,Watch7 40mm,,Wearables,1599.0,996.0,-603.0,-37.71,baja
+1796862938_GT_max_Galaxy Buds 3FE_,2026-12-09 18:35:38,GT,Q,MAX,max,Galaxy Buds 3FE,,Wearables,1196.0,996.0,-200.0,-16.72,baja
+1796862938_GT_max_Galaxy Buds4 Pro_,2026-12-09 18:35:38,GT,Q,MAX,max,Galaxy Buds4 Pro,,Wearables,1796.0,1696.0,-100.0,-5.57,baja
+1796862938_SV_curacao_sv_Galaxy-A07_4+128,2026-12-09 18:35:38,SV,$,La Curacao,curacao_sv,Galaxy-A07,4+128,Smartphones,139.0,153.0,14.0,10.07,subida
