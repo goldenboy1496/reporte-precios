@@ -1354,3 +1354,5 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1796908048_HN_walmart_hn_Galaxy-A27 5G_8+256,2026-12-10 07:07:28,HN,L,Walmart,walmart_hn,Galaxy-A27 5G,8+256,Smartphones,13715.1,12343.1,-1372.0,-10.0,baja
 1796908048_HN_walmart_hn_Galaxy-A57 5G_12+512,2026-12-10 07:07:28,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,12+512,Smartphones,21849.1,16655.1,-5194.0,-23.77,baja
 1796908048_HN_walmart_hn_Galaxy S26+_12+256,2026-12-10 07:07:28,HN,L,Walmart,walmart_hn,Galaxy S26+,12+256,Smartphones,38795.15,32005.15,-6790.0,-17.5,baja
+1796940414_SV_prado_Galaxy-A57 5G_8+256,2026-12-10 16:06:54,SV,$,Prado,prado,Galaxy-A57 5G,8+256,Smartphones,519.0,589.0,70.0,13.49,subida
+1796940414_HN_walmart_hn_Galaxy S26 Ultra_12+512GB,2026-12-10 16:06:54,HN,L,Walmart,walmart_hn,Galaxy S26 Ultra,12+512GB,Smartphones,30995.0,41511.15,10516.15,33.93,subida

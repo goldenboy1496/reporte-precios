@@ -21678,5 +21678,37 @@
     "diferencia": -6790.0,
     "pct_cambio": -17.5,
     "tipo": "baja"
+  },
+  {
+    "id": "1796940414_SV_prado_Galaxy-A57 5G_8+256",
+    "fecha": "2026-12-10 16:06:54",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Prado",
+    "retailer_key": "prado",
+    "mobile": "Galaxy-A57 5G",
+    "memoria": "8+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 519.0,
+    "precio_nuevo": 589.0,
+    "diferencia": 70.0,
+    "pct_cambio": 13.49,
+    "tipo": "subida"
+  },
+  {
+    "id": "1796940414_HN_walmart_hn_Galaxy S26 Ultra_12+512GB",
+    "fecha": "2026-12-10 16:06:54",
+    "pais": "HN",
+    "moneda": "L",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_hn",
+    "mobile": "Galaxy S26 Ultra",
+    "memoria": "12+512GB",
+    "categoria": "Smartphones",
+    "precio_anterior": 30995.0,
+    "precio_nuevo": 41511.15,
+    "diferencia": 10516.15,
+    "pct_cambio": 33.93,
+    "tipo": "subida"
   }
 ]
