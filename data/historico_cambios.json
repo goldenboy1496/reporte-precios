@@ -21758,5 +21758,21 @@
     "diferencia": 72.52,
     "pct_cambio": 23.49,
     "tipo": "subida"
+  },
+  {
+    "id": "1797025908_SV_walmart_sv_Galaxy-A27 5G_6+128",
+    "fecha": "2026-12-11 15:51:48",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_sv",
+    "mobile": "Galaxy-A27 5G",
+    "memoria": "6+128",
+    "categoria": "Smartphones",
+    "precio_anterior": 381.22,
+    "precio_nuevo": 308.7,
+    "diferencia": -72.52,
+    "pct_cambio": -19.02,
+    "tipo": "baja"
   }
 ]

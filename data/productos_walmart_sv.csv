@@ -10,9 +10,9 @@ id,nombre,precio,precio_num,precio_venta,url
 131103,Celular Samsung Galaxy A08 LTE 4 GB RAM 128 GB de almacenamiento Verde,$ 220.00,220.0,$220.00,https://www.walmart.com.sv/samsung-a07-s-lte-4-128gb-green-2/p
 131104,Celular Samsung Galaxy A08 LTE 4 GB RAM 128 GB de almacenamiento Azul,$ 279.00,279.0,$279.00,https://www.walmart.com.sv/samsung-a07-s-lte-4-128gb-violeta-6/p
 128271,Celular Samsung Galaxy A08 con 4 GB de RAM y 128 GB de almacenamiento,$ 236.18,236.18,$236.18,https://www.walmart.com.sv/samsung-galaxy-a08-4-128gb-azul-sv7422-5-6/p
+127670,Celular Samsung Galaxy S26 FE con 8 GB de RAM y 128 GB de almacenamiento,$ 999.00,999.0,$999.00,https://www.walmart.com.sv/celular-samsung-s26-fe-8-128gb-sv1700-5-5/p
 127662,Celular Samsung Galaxy S26 FE con 8 GB De RAM y 128 GB de almacenamiento,$ 979.02,979.02,$979.02,https://www.walmart.com.sv/celular-samsung-s26-fe-8-128gb-sv5094-5-8/p
 127658,Celular Samsung Galaxy S26 FE con 8 GB de RAM y 128 GB de almacenamiento,$ 999.00,999.0,$999.00,https://www.walmart.com.sv/celular-samsung-s26-fe-8-128gb-sv2916-5-7/p
-127670,Celular Samsung Galaxy S26 FE con 8 GB de RAM y 128 GB de almacenamiento,$ 999.00,999.0,$999.00,https://www.walmart.com.sv/celular-samsung-s26-fe-8-128gb-sv1700-5-5/p
 128092,Celular Samsung Galaxy A27 con 8 GB de RAM y 256 GB de almacenamiento color azul,$ 534.10,534.1,$534.10,https://www.walmart.com.sv/celular-samsung-galaxy-a27-8-256gb-azul-sv9868-5-6/p
 128264,Celular Samsung Galaxy A08 con 4 GB de RAM y 128 GB de almacenamiento color verde,$ 236.18,236.18,$236.18,https://www.walmart.com.sv/samsung-galaxy-a08-4-128gb-verde-sv7018-5-7/p
 128232,Celular Samsung Galaxy A18 con 4 GB de RAM y 128 GB de almacenamiento color azul,$ 290.00,290.0,$290.00,https://www.walmart.com.sv/celular-samsung-galaxy-a18-4-128gb-azul-sv4941-5-5/p
@@ -29,5 +29,11 @@ id,nombre,precio,precio_num,precio_venta,url
 118327,"Celular Samsung SM S26PL 256GB 5G 12GB RAM 256GB de Almacenamiento Celular Samsung Galaxy S26+ 12GB RAM y 256GB Almacenamiento, Colores Surtidos","$ 1,210.30",1210.3,"$1,210.30",https://www.walmart.com.sv/celular-samsung-s26-plus-256gb-sv1013-5-2/p
 128088,Celular Samsung SMA376BDGKGTO 5G 8GB RAM 256GB de Almacenamiento,$ 567.42,567.42,$567.42,https://www.walmart.com.sv/celular-samsung-a37-galaxy8-256gb-verde-sv8264-5-4/p
 127889,Tablet Samsung Galaxy A11 LTE con 4 GB de RAM y 64 GB de almacenamiento - 8.7 pulgadas (1 in = 2.54 cm),$ 199.00,199.0,$199.00,https://www.walmart.com.sv/tab-sams-a11-lte-4gb-64gb-5/p
+107332,Celular Samsung S25 ULTRA 5G 12GB RAM 512GB de Almacenamiento,"$ 1,250.00",1250.0,"$1,250.00",https://www.walmart.com.sv/samsung-cel-s25ultra-12-512gb-7-8-0-0-4-5/p
+119000,Celular Samsung S26 ULTRA 256 4G 12GB RAM 256GB de Almacenamiento,$ 965.00,965.0,$965.00,https://www.walmart.com.sv/samsung-s26-ultra-256gb-sv337-5-2/p
+124667,Celular Samsung SAMS A27 128 4G 6 GB RAM 128GB de Almacenamiento,$ 331.00,331.0,$331.00,https://www.walmart.com.sv/celular-samsung-a27-6-128gb-1/p
+121831,Celular Samsung A27 con 6 GB de RAM y 128 GB de almacenamiento,$ 308.70,308.7,$308.70,https://www.walmart.com.sv/samsung-celular-a27-6-128gb-sv581-5-8/p
+126022,Celular Samsung SM A37 256GB 4G 8GB RAM 256GB de Almacenamiento Blanco,$ 448.00,448.0,$448.00,https://www.walmart.com.sv/samsung-celular-a37-8-256gb-sv9388-5-0/p
+126024,Celular Samsung SM S26 U 256GB 5G 12GB RAM 256GB de Almacenamiento Violeta Cobalto,"$ 1,195.00",1195.0,"$1,195.00",https://www.walmart.com.sv/samsung-s26-ultra-12-256gb-sv6178-5-7/p
 113867,"SmartWatch Samsung Watch 8 44 44 mm WiFi, bluetooth",$ 285.00,285.0,$285.00,https://www.walmart.com.sv/reloj-samsung-watch8-40mm-colores-surtidos-1/p
 126599,"SmartWatch Samsung SML350NZKALTA 44 mm WiFi, bluetooth",$ 449.00,449.0,$449.00,https://www.walmart.com.sv/watch-sams-9-44mm-sv3421-5-4/p
