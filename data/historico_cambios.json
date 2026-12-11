@@ -21710,5 +21710,53 @@
     "diferencia": 10516.15,
     "pct_cambio": 33.93,
     "tipo": "subida"
+  },
+  {
+    "id": "1797009198_GT_max_Galaxy S26 Ultra_12+512GB",
+    "fecha": "2026-12-11 11:13:17",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy S26 Ultra",
+    "memoria": "12+512GB",
+    "categoria": "Smartphones",
+    "precio_anterior": 13396.0,
+    "precio_nuevo": 14996.0,
+    "diferencia": 1600.0,
+    "pct_cambio": 11.94,
+    "tipo": "subida"
+  },
+  {
+    "id": "1797009198_SV_curacao_sv_Galaxy-A07_4+128",
+    "fecha": "2026-12-11 11:13:18",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "La Curacao",
+    "retailer_key": "curacao_sv",
+    "mobile": "Galaxy-A07",
+    "memoria": "4+128",
+    "categoria": "Smartphones",
+    "precio_anterior": 153.0,
+    "precio_nuevo": 139.0,
+    "diferencia": -14.0,
+    "pct_cambio": -9.15,
+    "tipo": "baja"
+  },
+  {
+    "id": "1797009198_SV_walmart_sv_Galaxy-A27 5G_6+128",
+    "fecha": "2026-12-11 11:13:18",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_sv",
+    "mobile": "Galaxy-A27 5G",
+    "memoria": "6+128",
+    "categoria": "Smartphones",
+    "precio_anterior": 308.7,
+    "precio_nuevo": 381.22,
+    "diferencia": 72.52,
+    "pct_cambio": 23.49,
+    "tipo": "subida"
   }
 ]
