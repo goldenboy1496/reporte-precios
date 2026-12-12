@@ -1,49 +1,51 @@
 {
   "elektra": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025514.9746869,
-    "duracion_segundos": 17.7
+    "ultima_actualizacion": 1797042309.039468,
+    "duracion_segundos": 10.6
   },
   "gallo": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025636.8510258,
-    "duracion_segundos": 52.5
+    "ultima_actualizacion": 1797042412.0408924,
+    "duracion_segundos": 46.3
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025583.268577,
-    "duracion_segundos": 67.2
+    "ultima_actualizacion": 1797042364.7303846,
+    "duracion_segundos": 54.6
   },
   "diunsa": {
-    "estado": "ok",
-    "ultima_actualizacion": 1797025896.8327236,
-    "duracion_segundos": 61.0
+    "estado": "error",
+    "ultima_actualizacion": 1797042660.5004447,
+    "duracion_segundos": 69.4,
+    "log": "El scraper termino sin productos (CSV vacio)"
   },
   "elektra_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025834.6957307,
-    "duracion_segundos": 6.8
+    "ultima_actualizacion": 1797042590.0645738,
+    "duracion_segundos": 4.4
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1797025826.7987957,
-    "duracion_segundos": 20.1,
+    "ultima_actualizacion": 1797042584.6119583,
+    "duracion_segundos": 17.3,
     "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior."
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025653.5630326,
-    "duracion_segundos": 8.2
+    "ultima_actualizacion": 1797042427.560513,
+    "duracion_segundos": 8.3
   },
   "curacao_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025699.0081453,
-    "duracion_segundos": 44.4
+    "ultima_actualizacion": 1797042470.3128614,
+    "duracion_segundos": 41.7
   },
   "prado": {
-    "estado": "ok",
-    "ultima_actualizacion": 1797025798.0244548,
-    "duracion_segundos": 98.0
+    "estado": "error",
+    "ultima_actualizacion": 1797042559.410519,
+    "duracion_segundos": 88.0,
+    "log": "let Samsung Galaxy Tab A11 LTE 64GB -> $219.01\n  [Prado OK] Tablet Samsung S10 FE Wi-Fi 128GB -> $559.00\n  [Prado OK] Tablet Samsung Galaxy Tab S10 Lite Wi-Fi 128GB -> $379.00\n  [Prado OK] Tablet Samsung Tab A11+ LTE 128GB -> $409.00\nBuscando en Prado: https://www.prado.com.sv/catalogsearch/result/?q=galaxy+tab ...\nBuscando en Prado: https://www.prado.com.sv/catalogsearch/result/?q=samsung+watch ...\n  [Aviso] Timeout o error al cargar https://www.prado.com.sv/catalogsearch/result/?q=samsung+watch: Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: Unable to receive message from renderer\n  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff7ab212c85]\n\t(No symbol) [0x7ff7ab114b20]\n\t(No symbol) [0x7ff7aaf84313]\n\t(No symbol) [0x7ff7ab4d7fc5]\n\t(No symbol) [0x7ff7ab4d7a7b]\n\t(No symbol) [0x7ff7aaf78324]\n\t(No symbol) [0x7ff7aaf89e80]\n\t(No symbol) [0x7ff7aafb86f7]\n\t(No symbol) [0x7ff7aaf9d3f1]\n\t(No symbol) [0x7ff7aaf9e723]\n\t(No symbol) [0x7ff7ab676cdf]\n\t(No symbol) [0x7ff7ab6983b8]\n\t(No symbol) [0x7ff7ab68ca88]\n\t(No symbol) [0x7ff7ab33aede]\n\t(No symbol) [0x7ff7ab124003]\n\t(No symbol) [0x7ff7ab11ebd4]\n\t(No symbol) [0x7ff7ab11ed64]\n\t(No symbol) [0x7ff7ab10796c]\n\t(No symbol) [0x7ffd9189dda7]\n\t(No symbol) [0x7ffd93c99c6c]\n\n\n^^^^^^^^^^\n  File \"C:\\Users\\Bryan Roblero\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\webdriver.py\", line 458, in execute\n    self.error_handler.check_response(response)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\Bryan Roblero\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\selenium\\webdriver\\remote\\errorhandler.py\", line 233, in check_response\n    raise exception_class(message, screen, stacktrace)\nselenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff7ab212c85]\n\t(No symbol) [0x7ff7ab114b20]\n\t(No symbol) [0x7ff7ab4d968d]\n\t(No symbol) [0x7ff7aaf9d1e6]\n\t(No symbol) [0x7ff7aafaf4d2]\n\t(No symbol) [0x7ff7aafad353]\n\t(No symbol) [0x7ff7aafacebc]\n\t(No symbol) [0x7ff7aaf6dfcb]\n\t(No symbol) [0x7ff7aaf6e1a2]\n\t(No symbol) [0x7ff7aaf6e3c5]\n\t(No symbol) [0x7ff7ab676cdf]\n\t(No symbol) [0x7ff7ab6983b8]\n\t(No symbol) [0x7ff7ab68ca88]\n\t(No symbol) [0x7ff7ab33aede]\n\t(No symbol) [0x7ff7ab124003]\n\t(No symbol) [0x7ff7ab73eee3]\n\t(No symbol) [0x7ff7aaf6d024]\n\t(No symbol) [0x7ff7ab6eb56f]\n\t(No symbol) [0x7ffd9189dda7]\n\t(No symbol) [0x7ffd93c99c6c]"
   },
   "walmart": {
     "estado": "ok",
@@ -51,17 +53,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025805.6392906,
-    "duracion_segundos": 6.5
+    "ultima_actualizacion": 1797042566.3055723,
+    "duracion_segundos": 5.8
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025905.08094,
-    "duracion_segundos": 7.2
+    "ultima_actualizacion": 1797042669.3188202,
+    "duracion_segundos": 7.8
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1797025644.2736988,
-    "duracion_segundos": 6.3
+    "ultima_actualizacion": 1797042418.2282336,
+    "duracion_segundos": 5.1
   }
 }

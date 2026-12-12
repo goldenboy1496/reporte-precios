@@ -1360,3 +1360,4 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1797009198_SV_curacao_sv_Galaxy-A07_4+128,2026-12-11 11:13:18,SV,$,La Curacao,curacao_sv,Galaxy-A07,4+128,Smartphones,153.0,139.0,-14.0,-9.15,baja
 1797009198_SV_walmart_sv_Galaxy-A27 5G_6+128,2026-12-11 11:13:18,SV,$,Walmart,walmart_sv,Galaxy-A27 5G,6+128,Smartphones,308.7,381.22,72.52,23.49,subida
 1797025908_SV_walmart_sv_Galaxy-A27 5G_6+128,2026-12-11 15:51:48,SV,$,Walmart,walmart_sv,Galaxy-A27 5G,6+128,Smartphones,381.22,308.7,-72.52,-19.02,baja
+1797042672_GT_max_Galaxy-A57 5G_12+512,2026-12-11 20:31:12,GT,Q,MAX,max,Galaxy-A57 5G,12+512,Smartphones,6296.0,4997.0,-1299.0,-20.63,baja

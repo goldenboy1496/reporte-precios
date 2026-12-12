@@ -21774,5 +21774,21 @@
     "diferencia": -72.52,
     "pct_cambio": -19.02,
     "tipo": "baja"
+  },
+  {
+    "id": "1797042672_GT_max_Galaxy-A57 5G_12+512",
+    "fecha": "2026-12-11 20:31:12",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "MAX",
+    "retailer_key": "max",
+    "mobile": "Galaxy-A57 5G",
+    "memoria": "12+512",
+    "categoria": "Smartphones",
+    "precio_anterior": 6296.0,
+    "precio_nuevo": 4997.0,
+    "diferencia": -1299.0,
+    "pct_cambio": -20.63,
+    "tipo": "baja"
   }
 ]
