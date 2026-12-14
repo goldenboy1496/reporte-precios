@@ -21998,5 +21998,21 @@
     "diferencia": -100.0,
     "pct_cambio": -2.95,
     "tipo": "baja"
+  },
+  {
+    "id": "1797279891_SV_prado_Galaxy S25 Ultra_12+256",
+    "fecha": "2026-12-14 14:24:51",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Prado",
+    "retailer_key": "prado",
+    "mobile": "Galaxy S25 Ultra",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 1149.0,
+    "precio_nuevo": 999.0,
+    "diferencia": -150.0,
+    "pct_cambio": -13.05,
+    "tipo": "baja"
   }
 ]
