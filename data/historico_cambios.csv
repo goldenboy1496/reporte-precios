@@ -1375,3 +1375,7 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1797263096_HN_diunsa_Galaxy Buds 3FE_,2026-12-14 09:44:56,HN,L,Diunsa,diunsa,Galaxy Buds 3FE,,Wearables,2990.0,3590.0,600.0,20.07,subida
 1797263096_HN_diunsa_Galaxy Buds 3 [Jelly]_,2026-12-14 09:44:56,HN,L,Diunsa,diunsa,Galaxy Buds 3 [Jelly],,Wearables,3390.0,3290.0,-100.0,-2.95,baja
 1797279891_SV_prado_Galaxy S25 Ultra_12+256,2026-12-14 14:24:51,SV,$,Prado,prado,Galaxy S25 Ultra,12+256,Smartphones,1149.0,999.0,-150.0,-13.05,baja
+1797344251_GT_max_Galaxy-A56 5G_256,2026-12-15 08:17:30,GT,Q,MAX,max,Galaxy-A56 5G,256,Smartphones,4145.0,4099.0,-46.0,-1.11,baja
+1797344251_SV_prado_Galaxy S25 Ultra_12+256,2026-12-15 08:17:31,SV,$,Prado,prado,Galaxy S25 Ultra,12+256,Smartphones,999.0,2372.94,1373.94,137.53,subida
+1797344251_HN_walmart_hn_Galaxy-A57 5G_8+256,2026-12-15 08:17:31,HN,L,Walmart,walmart_hn,Galaxy-A57 5G,8+256,Smartphones,16999.0,14995.0,-2004.0,-11.79,baja
+1797344251_HN_walmart_hn_Galaxy S25 Ultra_12+256,2026-12-15 08:17:31,HN,L,Walmart,walmart_hn,Galaxy S25 Ultra,12+256,Smartphones,38295.0,28795.0,-9500.0,-24.81,baja
