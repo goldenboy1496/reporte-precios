@@ -22206,5 +22206,37 @@
     "diferencia": -300.0,
     "pct_cambio": -0.85,
     "tipo": "baja"
+  },
+  {
+    "id": "1797444387_GT_elektra_Galaxy-A37 5G_8+256",
+    "fecha": "2026-12-16 12:06:27",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Elektra",
+    "retailer_key": "elektra",
+    "mobile": "Galaxy-A37 5G",
+    "memoria": "8+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 3994.0,
+    "precio_nuevo": 3595.0,
+    "diferencia": -399.0,
+    "pct_cambio": -9.99,
+    "tipo": "baja"
+  },
+  {
+    "id": "1797444388_SV_prado_Galaxy S25 Ultra_12+256",
+    "fecha": "2026-12-16 12:06:28",
+    "pais": "SV",
+    "moneda": "$",
+    "retailer": "Prado",
+    "retailer_key": "prado",
+    "mobile": "Galaxy S25 Ultra",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 2372.94,
+    "precio_nuevo": 1149.0,
+    "diferencia": -1223.94,
+    "pct_cambio": -51.58,
+    "tipo": "baja"
   }
 ]
