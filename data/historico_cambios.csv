@@ -1434,3 +1434,27 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1797521801_HN_walmart_hn_Galaxy-A27 5G_6+128,2026-12-17 09:36:41,HN,L,Walmart,walmart_hn,Galaxy-A27 5G,6+128,Smartphones,9109.1,9295.0,185.9,2.04,subida
 1797521801_HN_walmart_hn_Galaxy S26_12+256,2026-12-17 09:36:41,HN,L,Walmart,walmart_hn,Galaxy S26,12+256,Smartphones,20000.0,34995.0,14995.0,74.98,subida
 1797521801_HN_walmart_hn_Galaxy S26 Ultra_12+512GB,2026-12-17 09:36:41,HN,L,Walmart,walmart_hn,Galaxy S26 Ultra,12+512GB,Smartphones,41511.15,42795.0,1283.85,3.09,subida
+1797608760_GT_max_Galaxy-A07s_64GB,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A07s,64GB,Smartphones,1495.0,1459.0,-36.0,-2.41,baja
+1797608760_GT_max_Galaxy-A08_4+64,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A08,4+64,Smartphones,1696.0,1699.0,3.0,0.18,subida
+1797608760_GT_max_Galaxy-A18_4+128,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A18,4+128,Smartphones,2495.0,2349.0,-146.0,-5.85,baja
+1797608760_GT_max_Galaxy-A17_8+256,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A17,8+256,Smartphones,3295.0,3099.0,-196.0,-5.95,baja
+1797608760_GT_max_Galaxy-A27 5G_6+128,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A27 5G,6+128,Smartphones,3195.0,2999.0,-196.0,-6.13,baja
+1797608760_GT_max_Galaxy-A37 5G_6+128,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A37 5G,6+128,Smartphones,3595.0,3379.0,-216.0,-6.01,baja
+1797608760_GT_max_Galaxy-A57 5G_8+128,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A57 5G,8+128,Smartphones,4195.0,4099.0,-96.0,-2.29,baja
+1797608760_GT_max_Galaxy-A37 5G_8+256,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A37 5G,8+256,Smartphones,4095.0,3999.0,-96.0,-2.34,baja
+1797608760_GT_max_Galaxy-A57 5G_8+256,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A57 5G,8+256,Smartphones,4895.0,4699.0,-196.0,-4.0,baja
+1797608760_GT_max_Galaxy-A57 5G_12+512,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy-A57 5G,12+512,Smartphones,6495.0,6299.0,-196.0,-3.02,baja
+1797608760_GT_walmart_Galaxy S26_12+256,2026-12-18 09:45:59,GT,Q,Walmart,walmart,Galaxy S26,12+256,Smartphones,6559.18,7599.05,1039.87,15.85,subida
+1797608760_GT_max_Galaxy S25 Ultra_12+256,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy S25 Ultra,12+256,Smartphones,11995.0,8899.0,-3096.0,-25.81,baja
+1797608760_GT_max_Galaxy S26 Ultra_256GB,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy S26 Ultra,256GB,Smartphones,14995.0,9999.0,-4996.0,-33.32,baja
+1797608760_GT_max_Galaxy S26 Ultra_12+512GB,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy S26 Ultra,12+512GB,Smartphones,10999.0,13399.0,2400.0,21.82,subida
+1797608760_GT_max_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-18 09:45:59,GT,Q,MAX,max,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,1495.0,996.0,-499.0,-33.38,baja
+1797608760_GT_max_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,1795.0,1596.0,-199.0,-11.09,baja
+1797608760_GT_max_Galaxy Tab A11+ Wifi (No Bookover)_6+128GB,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy Tab A11+ Wifi (No Bookover),6+128GB,Tablets,2395.0,2199.0,-196.0,-8.18,baja
+1797608760_GT_max_Galaxy Watch Ultra_,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy Watch Ultra,,Wearables,3895.0,3399.0,-496.0,-12.73,baja
+1797608760_GT_max_Galaxy Watch Ultra Refresh_,2026-12-18 09:45:59,GT,Q,MAX,max,Galaxy Watch Ultra Refresh,,Wearables,3895.0,3399.0,-496.0,-12.73,baja
+1797608760_GT_max_Watch8 Classic 46mm BT_,2026-12-18 09:45:59,GT,Q,MAX,max,Watch8 Classic 46mm BT,,Wearables,4195.0,3999.0,-196.0,-4.67,baja
+1797608760_GT_max_Watch8 44mm BT_,2026-12-18 09:45:59,GT,Q,MAX,max,Watch8 44mm BT,,Wearables,3195.0,2699.0,-496.0,-15.52,baja
+1797608760_GT_max_Watch8 40mm BT_,2026-12-18 09:45:59,GT,Q,MAX,max,Watch8 40mm BT,,Wearables,2895.0,1296.0,-1599.0,-55.23,baja
+1797608760_SV_walmart_sv_Galaxy-A27 5G_6+128,2026-12-18 09:46:00,SV,$,Walmart,walmart_sv,Galaxy-A27 5G,6+128,Smartphones,315.0,389.0,74.0,23.49,subida
+1797608760_SV_prado_Glaxy Tab A11 Wifi (No Bookcover)_4+64GB,2026-12-18 09:46:00,SV,$,Prado,prado,Glaxy Tab A11 Wifi (No Bookcover),4+64GB,Tablets,149.0,179.0,30.0,20.13,subida

@@ -1,54 +1,49 @@
 {
   "elektra": {
-    "estado": "error",
-    "ultima_actualizacion": 1797538276.0384076,
-    "duracion_segundos": 12.7,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "estado": "ok",
+    "ultima_actualizacion": 1797608284.8733532,
+    "duracion_segundos": 3.5
   },
   "gallo": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538390.100331,
-    "duracion_segundos": 17.5
+    "ultima_actualizacion": 1797608418.5681255,
+    "duracion_segundos": 79.2
   },
   "max": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538371.5072145,
-    "duracion_segundos": 94.4
+    "ultima_actualizacion": 1797608338.3691447,
+    "duracion_segundos": 52.4
   },
   "diunsa": {
-    "estado": "error",
-    "ultima_actualizacion": 1797538562.2713516,
-    "duracion_segundos": 29.5,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "estado": "ok",
+    "ultima_actualizacion": 1797608750.2943022,
+    "duracion_segundos": 40.4
   },
   "elektra_hn": {
-    "estado": "error",
-    "ultima_actualizacion": 1797538531.7315981,
-    "duracion_segundos": 1.9,
-    "log": "Iniciando scraping de Elektra Honduras (API VTEX con filtro de existencias)...\n[ERROR] Error al consultar Elektra HN: <urlopen error [Errno 11001] getaddrinfo failed>"
+    "estado": "ok",
+    "ultima_actualizacion": 1797608708.8498926,
+    "duracion_segundos": 5.1
   },
   "jetstereo": {
     "estado": "error",
-    "ultima_actualizacion": 1797538528.7060142,
-    "duracion_segundos": 34.4,
-    "log": "016da93]\n\t(No symbol) [0x7ff7501680c4]\n\t(No symbol) [0x7ff75016824e]\n\t(No symbol) [0x7ff75015008c]\n\t(No symbol) [0x7ffe5947dda7]\n\t(No symbol) [0x7ffe5a6d9c6c]\n\nTarjetas encontradas: 0\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Aviso] Timeout o error al cargar https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=159.0.8154.107)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff7502608f5]\n\t(No symbol) [0x7ff75015d510]\n\t(No symbol) [0x7ff74fff15bd]\n\t(No symbol) [0x7ff75081354c]\n\t(No symbol) [0x7ff74ffe7f3a]\n\t(No symbol) [0x7ff7505619af]\n\t(No symbol) [0x7ff750560d92]\n\t(No symbol) [0x7ff750560e5a]\n\t(No symbol) [0x7ff74ffe5608]\n\t(No symbol) [0x7ff74ffe6512]\n\t(No symbol) [0x7ff74fff25d2]\n\t(No symbol) [0x7ff750026a94]\n\t(No symbol) [0x7ff75001ce3a]\n\t(No symbol) [0x7ff750025b71]\n\t(No symbol) [0x7ff75000a87b]\n\t(No symbol) [0x7ff75000bbc3]\n\t(No symbol) [0x7ff75073695f]\n\t(No symbol) [0x7ff7507564f8]\n\t(No symbol) [0x7ff75074a930]\n\t(No symbol) [0x7ff75038a1ee]\n\t(No symbol) [0x7ff75016da93]\n\t(No symbol) [0x7ff7501680c4]\n\t(No symbol) [0x7ff75016824e]\n\t(No symbol) [0x7ff75015008c]\n\t(No symbol) [0x7ffe5947dda7]\n\t(No symbol) [0x7ffe5a6d9c6c]\n\nTarjetas encontradas: 0\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior.\n\nThere was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache\nThere was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache\nThere was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache\nThere was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache"
+    "ultima_actualizacion": 1797608702.7053428,
+    "duracion_segundos": 29.4,
+    "log": "Iniciando scraping de Jetstereo Honduras (Modo: Invisible)...\nCargando Jetstereo: https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/smartphones?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/tablets?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/wearables?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\nCargando Jetstereo: https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1 ...\n  [Bloqueo] Jetstereo muestra verificaciÃ³n de seguridad (Cloudflare) en https://www.jetstereo.com/category/audio-portatil?brand=6&perPage=50&currentPage=1. Omitiendo para respetar el bloqueo.\n\n[!] Jetstereo no devolviÃ³ productos (posible verificaciÃ³n de seguridad/Cloudflare). No se sobrescribiÃ³ el CSV anterior."
   },
   "siman": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538396.2067602,
-    "duracion_segundos": 2.0
+    "ultima_actualizacion": 1797608433.9953852,
+    "duracion_segundos": 8.5
   },
   "curacao_sv": {
-    "estado": "error",
-    "ultima_actualizacion": 1797538425.5292768,
-    "duracion_segundos": 28.3,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "estado": "ok",
+    "ultima_actualizacion": 1797608569.6506486,
+    "duracion_segundos": 134.6
   },
   "prado": {
-    "estado": "error",
-    "ultima_actualizacion": 1797538490.1706204,
-    "duracion_segundos": 63.6,
-    "log": "El scraper termino sin productos (CSV vacio)"
+    "estado": "ok",
+    "ultima_actualizacion": 1797608665.905807,
+    "duracion_segundos": 95.2
   },
   "walmart": {
     "estado": "ok",
@@ -56,17 +51,17 @@
   },
   "walmart_sv": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538493.2155201,
-    "duracion_segundos": 1.9
+    "ultima_actualizacion": 1797608672.289825,
+    "duracion_segundos": 5.3
   },
   "walmart_hn": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538565.2734146,
-    "duracion_segundos": 1.9
+    "ultima_actualizacion": 1797608757.2620938,
+    "duracion_segundos": 5.9
   },
   "walmart_gt": {
     "estado": "ok",
-    "ultima_actualizacion": 1797538393.1678503,
-    "duracion_segundos": 2.0
+    "ultima_actualizacion": 1797608424.4414277,
+    "duracion_segundos": 4.8
   }
 }
