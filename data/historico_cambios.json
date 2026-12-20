@@ -23342,5 +23342,37 @@
     "diferencia": 30.0,
     "pct_cambio": 20.13,
     "tipo": "subida"
+  },
+  {
+    "id": "1797753524_GT_elektra_Galaxy S24 FE_8+256",
+    "fecha": "2026-12-20 01:58:43",
+    "pais": "GT",
+    "moneda": "Q",
+    "retailer": "Elektra",
+    "retailer_key": "elektra",
+    "mobile": "Galaxy S24 FE",
+    "memoria": "8+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 4594.0,
+    "precio_nuevo": 3999.0,
+    "diferencia": -595.0,
+    "pct_cambio": -12.95,
+    "tipo": "baja"
+  },
+  {
+    "id": "1797753524_HN_walmart_hn_Galaxy S26_12+256",
+    "fecha": "2026-12-20 01:58:44",
+    "pais": "HN",
+    "moneda": "L",
+    "retailer": "Walmart",
+    "retailer_key": "walmart_hn",
+    "mobile": "Galaxy S26",
+    "memoria": "12+256",
+    "categoria": "Smartphones",
+    "precio_anterior": 34995.0,
+    "precio_nuevo": 20000.0,
+    "diferencia": -14995.0,
+    "pct_cambio": -42.85,
+    "tipo": "baja"
   }
 ]
