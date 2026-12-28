@@ -1492,3 +1492,7 @@ id,fecha,pais,moneda,retailer,retailer_key,mobile,memoria,categoria,precio_anter
 1798339693_SV_walmart_sv_Galaxy Watch Ultra2_,2026-12-26 20:48:13,SV,$,Walmart,walmart_sv,Galaxy Watch Ultra2,,Wearables,769.0,645.0,-124.0,-16.12,baja
 1798339693_HN_walmart_hn_Galaxy S26_12+256,2026-12-26 20:48:13,HN,L,Walmart,walmart_hn,Galaxy S26,12+256,Smartphones,20000.0,34995.0,14995.0,74.98,subida
 1798339693_HN_walmart_hn_Galaxy Tab A11 LTE (No Bookcover)_4+64GB,2026-12-26 20:48:13,HN,L,Walmart,walmart_hn,Galaxy Tab A11 LTE (No Bookcover),4+64GB,Tablets,4846.05,7618.05,2772.0,57.2,subida
+1798489268_GT_walmart_Galaxy-A17_4+128,2026-12-28 14:21:08,GT,Q,Walmart,walmart,Galaxy-A17,4+128,Smartphones,1799.0,1849.0,50.0,2.78,subida
+1798489268_GT_elektra_Galaxy S26 Ultra_256GB,2026-12-28 14:21:08,GT,Q,Elektra,elektra,Galaxy S26 Ultra,256GB,Smartphones,8889.0,9994.0,1105.0,12.43,subida
+1798489269_SV_walmart_sv_Galaxy-A08_4+128,2026-12-28 14:21:09,SV,$,Walmart,walmart_sv,Galaxy-A08,4+128,Smartphones,279.0,215.6,-63.4,-22.72,baja
+1798489269_SV_walmart_sv_Galaxy-A57 5G_8+256,2026-12-28 14:21:09,SV,$,Walmart,walmart_sv,Galaxy-A57 5G,8+256,Smartphones,500.78,511.0,10.22,2.04,subida
